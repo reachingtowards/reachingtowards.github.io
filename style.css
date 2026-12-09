@@ -152,6 +152,18 @@ body.lang-af .share figure:first-child { order: 2; }
 .o-right { color: var(--ink); } .o-partly-right { color: var(--sepia); } .o-wrong { color: var(--red); } .o-too-early { color: var(--sepia); opacity: .7; }
 .week p + p { margin-top: 10px; }
 
+/* ---------- Videos ---------- */
+.vsec { margin-bottom: 44px; }
+.vhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 16px; }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px; }
+.vcard { display: block; background: var(--paper-card); padding: 10px 10px 14px; text-decoration: none; color: var(--ink);
+  box-shadow: 0 10px 22px -16px rgba(60, 45, 25, .5); transition: transform .15s; }
+.vcard:hover { transform: translateY(-2px) rotate(-.3deg); color: var(--ink); }
+.vcard img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--navy); }
+.vcard .kicker { margin: 12px 4px 4px; }
+.vcard h4 { margin: 0 4px 8px; font-size: 1.08rem; line-height: 1.3; }
+.vgo { margin: 0 4px; font: 700 .7rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sepia); }
+
 /* ---------- Footer: navy, like the end card ---------- */
 footer { background: var(--navy); color: var(--cream-soft); padding: 34px 0 40px; }
 footer .inner { display: flex; gap: 26px; align-items: center; }
