@@ -1,0 +1,72 @@
+"""Turn the articles written in the editor (articles/*.md) into web pages.
+
+For each article that is not a draft, fills article-template.html (made by the weekly site
+build) and writes articles/<name>.html. Also writes articles/index.json for the Articles page.
+Runs automatically whenever an article or the template changes."""
+import html
+import json
+import pathlib
+import re
+
+import markdown
+import yaml
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+ART = ROOT / "articles"
+MONTHS = {"en": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                 "October", "November", "December"],
+          "af": ["Januarie", "Februarie", "Maart", "April", "Mei", "Junie", "Julie", "Augustus", "September",
+                 "Oktober", "November", "Desember"]}
+
+
+def nice(d, l):
+    y, m, day = str(d)[:10].split("-")
+    return f"{int(day)} {MONTHS[l][int(m) - 1]} {y}"
+
+
+def read(path):
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", text, re.S)
+    meta = (yaml.safe_load(m.group(1)) if m else {}) or {}
+    body = m.group(2) if m else text
+    return meta, body
+
+
+def main():
+    template = (ROOT / "article-template.html").read_text(encoding="utf-8")
+    index, keep = [], set()
+    for md in sorted(ART.glob("*.md")):
+        meta, body = read(md)
+        if meta.get("draft") or not meta.get("title"):
+            continue
+        lang = meta.get("language") if meta.get("language") in ("en", "af") else "en"
+        date = str(meta.get("date") or "")[:10]
+        e = lambda s: html.escape(str(s or ""), quote=True)
+        head = f'<p class="kicker">{e(meta.get("project") or "")}{" · " if meta.get("project") and date else ""}{e(nice(date, lang) if date else "")}</p>'
+        head += f'<h1 class="art-title">{e(meta["title"])}</h1>'
+        if meta.get("summary"):
+            head += f'<p class="art-summary">{e(meta["summary"])}</p>'
+        if meta.get("image"):
+            head += f'<img class="art-image" src="{e(meta["image"])}" alt="">'
+        content = markdown.markdown(body, extensions=["extra", "sane_lists", "smarty"])
+        page = (template.replace("{{TITLE}}", e(meta["title"]))
+                .replace("{{DESCRIPTION}}", e(meta.get("summary") or meta["title"]))
+                .replace("{{IMAGE}}", e(meta.get("image") or "/cards/reaching-towards.jpg"))
+                .replace("{{LANG}}", lang)
+                .replace("{{ARTICLE}}", f'<header class="art-head">{head}</header><div class="art-body">{content}</div>'))
+        out = ART / f"{md.stem}.html"
+        out.write_text(page, encoding="utf-8")
+        keep.add(out.name)
+        index.append({"slug": md.stem, "title": meta["title"], "date": date, "language": lang,
+                      "summary": meta.get("summary") or "", "image": meta.get("image") or "",
+                      "project": meta.get("project") or ""})
+    for old in ART.glob("*.html"):
+        if old.name not in keep:
+            old.unlink()
+    index.sort(key=lambda a: a["date"], reverse=True)
+    (ART / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(len(index), "articles published")
+
+
+if __name__ == "__main__":
+    main()

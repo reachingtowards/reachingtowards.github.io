@@ -18,7 +18,7 @@
 <circle cx="950" cy="950" r="150"/><circle cx="950" cy="950" r="260" stroke-dasharray="7 9"/>
 <circle cx="950" cy="950" r="390"/><circle cx="950" cy="950" r="540" stroke-dasharray="7 9"/>
 <circle cx="950" cy="950" r="710"/><circle cx="950" cy="950" r="900" stroke-dasharray="7 9"/></g></svg>
-<div class="topbar"><nav><div lang="en"><a href="./" class="">This week</a><a href="archive.html" class="">Past weeks</a><a href="videos.html" class="">Videos</a><a href="corrections.html" class="here">Corrections</a><a href="about.html" class="">About</a></div><div lang="af"><a href="./" class="">Hierdie week</a><a href="archive.html" class="">Vorige weke</a><a href="videos.html" class="">Video&#x27;s</a><a href="corrections.html" class="here">Regstellings</a><a href="about.html" class="">Oor ons</a></div></nav>
+<div class="topbar"><nav><div lang="en"><a href="./" class="">This week</a><a href="archive.html" class="">Past weeks</a><a href="videos.html" class="">Videos</a><a href="articles.html" class="">Articles</a><a href="corrections.html" class="here">Corrections</a><a href="about.html" class="">About</a></div><div lang="af"><a href="./" class="">Hierdie week</a><a href="archive.html" class="">Vorige weke</a><a href="videos.html" class="">Video&#x27;s</a><a href="articles.html" class="">Artikels</a><a href="corrections.html" class="here">Regstellings</a><a href="about.html" class="">Oor ons</a></div></nav>
 <div class="langswitch" role="group" aria-label="Language / Taal"><button data-lang="en"><span class="long">English</span><span class="short">EN</span></button><button data-lang="af"><span class="long">Afrikaans</span><span class="short">AF</span></button></div></div>
 <div class="wrap inner"><img class="logo" src="assets/img/logo-sepia.png" alt="Reaching Towards Chi-Rho stamp"><div><div lang="en"><p class="kicker">Philippians 3:13</p><h1>Reaching Towards</h1><div class="redrule"></div><p class="tagline">Weekly prayer for the global church</p></div><div lang="af"><p class="kicker">Filippense 3:14</p><h1>Jaag Na</h1><div class="redrule"></div><p class="tagline">Weeklikse gebed vir die wêreldkerk</p></div></div></div>
 </header>
@@ -32,7 +32,8 @@
   try { saved = localStorage.getItem("rt-lang"); } catch (e) {}
   var q = (location.search.match(/lang=(en|af)/) || [])[1];
   var nav = (navigator.language || "").toLowerCase().indexOf("af") === 0 ? "af" : "en";
-  set(q || saved || nav);
+  var art = document.querySelector("[data-article-lang]");
+  set(q || (art && art.getAttribute("data-article-lang")) || saved || nav);
   function set(l) {
     b.className = b.className.replace(/lang-\w+/, "") + " lang-" + l;
     document.documentElement.lang = l;

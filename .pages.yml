@@ -1,0 +1,49 @@
+# Settings for the article editor (Pages CMS: https://app.pagescms.org). Sign in with GitHub.
+media:
+  input: articles/images
+  output: /articles/images
+  categories: [image]
+
+content:
+  - name: articles
+    label: Articles / Artikels
+    type: collection
+    path: articles
+    icon: News01
+    view:
+      fields: [title, date, language, draft]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title / Titel
+        type: string
+        required: true
+      - name: date
+        label: Date / Datum
+        type: date
+      - name: language
+        label: Language / Taal
+        type: select
+        options:
+          values:
+            - { value: en, label: English }
+            - { value: af, label: Afrikaans }
+      - name: summary
+        label: One-line summary (shown in the list and when shared) / Opsomming in een reël
+        type: text
+      - name: image
+        label: Picture at the top (optional) / Prent bo-aan (opsioneel)
+        type: image
+      - name: project
+        label: Series or project (optional) / Reeks of projek (opsioneel)
+        type: string
+      - name: draft
+        label: Draft, not on the website yet / Konsep, nog nie op die webwerf nie
+        type: boolean
+        default: true
+      - name: body
+        label: Article / Artikel
+        type: rich-text
