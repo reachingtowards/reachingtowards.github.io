@@ -222,3 +222,66 @@ footer .credit { margin-top: 12px; font-size: .78rem; opacity: .7; max-width: 62
 
 .langswitch .short { display: none; }
 @media (max-width: 640px) { .langswitch .short { display: inline; } }
+
+/* ---------- Pray for a country ---------- */
+.pick { display: block; margin-bottom: 26px; }
+.pick .kicker { display: block; margin-bottom: 8px; }
+select.search { appearance: auto; cursor: pointer; }
+.ctools { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; }
+.ctools .btn { border: 0; cursor: pointer; }
+.country .cname { margin: 0 0 14px; font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.15; }
+.country h4 { margin: 0 0 8px; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--sepia); }
+.facts { display: grid; grid-template-columns: minmax(130px, 34%) 1fr; gap: 6px 18px; margin: 0; font-size: .98rem; }
+.facts dt { font: 400 .88rem/1.6 "Special Elite", "Courier New", monospace; color: var(--sepia); }
+.facts dd { margin: 0; }
+.country .big { margin: 0 0 12px; font-size: 2.2rem; font-weight: 700; line-height: 1.1; }
+.country .big small { display: block; font-size: .95rem; font-weight: 400; color: var(--sepia); margin-top: 4px; }
+.relbar { display: flex; height: 22px; border-radius: 2px; overflow: hidden; background: var(--rule); margin-bottom: 12px; }
+.relbar span { display: block; height: 100%; }
+.relkey { list-style: none; padding: 0; margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .94rem; }
+.relkey i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 2px; vertical-align: -1px; }
+.r0 { background: var(--navy); } .r1 { background: var(--sepia); } .r2 { background: var(--cream-soft); } .r3 { background: var(--red); }
+.r4 { background: var(--ochre); } .r5 { background: var(--ink); } .r6 { background: #ddd3bd; }
+.country .wwl { margin: 14px 0 0; font-size: .95rem; }
+.prompts { margin: 0; padding-left: 22px; }
+.prompts li { margin-bottom: 10px; font-style: italic; color: var(--sepia); }
+.country .note { font-size: .86rem; color: var(--sepia); font-style: italic; margin: 8px 0 0; }
+.country ul { margin: 0; padding-left: 18px; }
+.country li { margin-bottom: 5px; }
+.csrc { grid-template-columns: 1fr; }
+.srclist { font-size: .82rem !important; }
+
+/* Slides: the navy panel, full screen */
+.slides { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; justify-content: center; padding: 6vh 8vw; cursor: pointer;
+  color: var(--cream);
+  background: radial-gradient(circle at 88% 30%, rgba(160, 98, 30, .38), transparent 46%),
+    radial-gradient(ellipse at 50% 50%, #1b2132 0%, var(--navy) 62%, #0f131d 100%); }
+.slides[hidden] { display: none; }
+.slide { max-width: 1100px; }
+.slide .tag { font: 700 clamp(.9rem, 1.6vw, 1.3rem) "Josefin", sans-serif; letter-spacing: .22em; text-transform: uppercase; color: var(--ochre); margin: 0 0 2vh; }
+.slide .huge { font-size: clamp(3rem, 9vw, 7rem); line-height: 1.02; margin: 0 0 2vh; color: #f5ebd4; }
+.slide p { font-size: clamp(1.1rem, 2.2vw, 1.8rem); color: var(--cream-soft); margin: 0; }
+.slide .sprompt { font-size: clamp(1.5rem, 3.4vw, 2.8rem); line-height: 1.35; color: #f5ebd4; font-style: italic; }
+.sgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 4vh 4vw; }
+.sgrid span { display: block; font: 400 clamp(.9rem, 1.6vw, 1.3rem) "Special Elite", monospace; color: var(--cream-soft); }
+.sgrid strong { font-size: clamp(2rem, 5vw, 4rem); color: #f5ebd4; line-height: 1.1; }
+.slide .relbar { height: 6vh; }
+.slide .relkey { font-size: clamp(1rem, 2vw, 1.6rem); color: var(--cream); gap: 1vh 3vw; }
+.slide .r0 { background: #f5ebd4; } .slide .r2 { background: #8a8172; }
+.slide .ssrc { font-size: clamp(.8rem, 1.3vw, 1.05rem); color: var(--cream-soft); padding-left: 20px; }
+.slide .surl { margin-top: 3vh; color: var(--ochre); font-family: "Special Elite", monospace; }
+.slide-hint { position: absolute; bottom: 3vh; right: 4vw; margin: 0; font: 700 .72rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--cream-soft); opacity: .6; }
+
+@media (max-width: 640px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 8px; } }
+@media print {
+  .pick, .ctools, .slides, .masthead .rings { display: none !important; }
+  .country .card { break-inside: avoid; margin-bottom: 0; }
+  .country { gap: 12px; }
+  .relbar, .relkey i { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+.news { list-style: none; padding: 0 !important; margin: 0 0 12px !important; }
+.news li { margin-bottom: 12px !important; font-size: .98rem; }
+.news .ndate { display: block; font: 400 .82rem "Special Elite", "Courier New", monospace; color: var(--sepia); }
+.news a { font-size: .9rem; white-space: nowrap; }
+.news + .btn { border: 0; cursor: pointer; }
+@media print { .news .more { display: list-item !important; } .news + .btn { display: none; } }
