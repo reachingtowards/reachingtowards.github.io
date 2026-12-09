@@ -1,0 +1,9 @@
+{
+  "name": "Reaching Towards · Jaag Na",
+  "short_name": "Reaching Towards",
+  "icons": [{"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"}],
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f1ede2",
+  "theme_color": "#f1ede2"
+}

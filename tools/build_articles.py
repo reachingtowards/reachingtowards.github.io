@@ -32,6 +32,12 @@ def read(path):
     return meta, body
 
 
+def absolute(path):
+    """Link previews (WhatsApp, Facebook) need the picture's full address."""
+    path = str(path)
+    return path if path.startswith("http") else "https://reachingtowards.org/" + path.lstrip("/")
+
+
 def main():
     template = (ROOT / "article-template.html").read_text(encoding="utf-8")
     index, keep = [], set()
@@ -53,7 +59,7 @@ def main():
         content = markdown.markdown(body, extensions=["extra", "sane_lists", "smarty"])
         page = (template.replace("{{TITLE}}", e(meta["title"]))
                 .replace("{{DESCRIPTION}}", e(meta.get("summary") or meta["title"]))
-                .replace("{{IMAGE}}", e(meta.get("image") or "/cards/reaching-towards.jpg"))
+                .replace("{{IMAGE}}", e(absolute(meta.get("image") or "cards/reaching-towards.jpg")))
                 .replace("{{LANG}}", lang)
                 .replace("{{ARTICLE}}", f'<header class="art-head">{head}</header><div class="art-body">{content}</div>'))
         out = ART / f"{md.stem}.html"

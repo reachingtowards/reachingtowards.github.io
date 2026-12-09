@@ -1,14 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-af="Week van 5 Desember 2026 · Jaag Na · Reaching Towards">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Week of 5 December 2026 · Reaching Towards · Jaag Na</title>
-<meta name="description" content="Weekly prayer for the global church, in English and Afrikaans. / Weeklikse gebed vir die wêreldkerk.">
+<meta name="description" content="The church is growing fastest where we look least. Prayer for the week of 5 December 2026. / Die kerk groei die vinnigste waar ons die minste kyk.">
 <meta property="og:title" content="Week of 5 December 2026 · Reaching Towards · Jaag Na">
-<meta property="og:description" content="Weekly prayer for the global church · Weeklikse gebed vir die wêreldkerk">
-<meta property="og:image" content="cards/reaching-towards.jpg">
-<link rel="icon" href="assets/img/logo-sepia.png">
+<meta property="og:description" content="The church is growing fastest where we look least. Prayer for the week of 5 December 2026. / Die kerk groei die vinnigste waar ons die minste kyk.">
+<meta property="og:image" content="https://reachingtowards.org/cards/2026-12-05-reaching-towards.jpg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reaching Towards · Jaag Na">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://reachingtowards.org/week-2026-12-05.html">
+<meta property="og:url" content="https://reachingtowards.org/week-2026-12-05.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#f1ede2">
 <link rel="preload" href="assets/fonts/Lora-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -51,16 +60,18 @@
 <section class="check"><div><h4>Hoe ons kontroleer</h4><p>Elke item skakel na &#x27;n openbare bron. Ons vra jou net om te bid oor gebeure wat bevestig is of betroubaar berig word, en as &#x27;n getal van &#x27;n sendingorganisasie kom, sê ons wie getel het. As ons iets verkeerd het, sal ons dit openlik sê.</p></div>
 <div><h4>Bronne hierdie week</h4><ul><li><a href="https://wycliffe.org.uk/statistics">Wycliffe UK statistics</a></li><li><a href="https://www.pewresearch.org/religion/2026/11/18/the-future-of-the-global-christian-population/">Pew Research Center, *The Future of the Global Christian Population*</a></li></ul></div></section></div>
 </main>
-<footer><div class="wrap inner"><img src="assets/img/logo-paper.png" alt=""><div><div lang="en"><p class="tagline">Updated every week</p><p>A monthly look at what God is doing in his church around the world.</p><p><a href="https://www.youtube.com/@ReachingTowards">Reaching Towards on YouTube</a> · <a href="https://www.youtube.com/@JaagNaa">In Afrikaans: Jaag Na</a></p><p class="credit">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p></div><div lang="af"><p class="tagline">Elke week bygewerk</p><p>Bybelstudies en die wêreldkerk, in Afrikaans.</p><p><a href="https://www.youtube.com/@JaagNaa">Jaag Na op YouTube</a> · <a href="https://www.youtube.com/@ReachingTowards">In English: Reaching Towards</a></p><p class="credit">Skrifaanhalings uit die Bybel in Afrikaans (1933/53-vertaling), © Bybelgenootskap van Suid-Afrika.</p></div></div></div></footer>
+<footer><div class="wrap inner"><img src="assets/img/logo-paper.png" alt=""><div><div lang="en"><p class="tagline">Updated every week</p><p>On YouTube: a monthly look at what God is doing in his church around the world.</p><p><a href="https://www.youtube.com/@ReachingTowards">Reaching Towards on YouTube</a> · <a href="https://www.youtube.com/@JaagNaa">In Afrikaans: Jaag Na</a></p><p class="credit">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p></div><div lang="af"><p class="tagline">Elke week bygewerk</p><p>Bybelstudies en die wêreldkerk, in Afrikaans.</p><p><a href="https://www.youtube.com/@JaagNaa">Jaag Na op YouTube</a> · <a href="https://www.youtube.com/@ReachingTowards">In English: Reaching Towards</a></p><p class="credit">Skrifaanhalings uit die Bybel in Afrikaans (1933/53-vertaling), © Bybelgenootskap van Suid-Afrika.</p></div></div></div></footer>
 <script>
 (function () {
   var b = document.body, saved = null;
+  var h = document.documentElement, titles = {en: document.title, af: h.getAttribute("data-title-af") || document.title};
   try { saved = localStorage.getItem("rt-lang"); } catch (e) {}
   var q = (location.search.match(/lang=(en|af)/) || [])[1];
   var nav = (navigator.language || "").toLowerCase().indexOf("af") === 0 ? "af" : "en";
   var art = document.querySelector("[data-article-lang]");
   set(q || (art && art.getAttribute("data-article-lang")) || saved || nav);
   function set(l) {
+    if (h.hasAttribute("data-title-af")) document.title = titles[l];  // the Countries page sets its own titles
     b.className = b.className.replace(/lang-\w+/, "") + " lang-" + l;
     document.documentElement.lang = l;
     try { localStorage.setItem("rt-lang", l); } catch (e) {}
