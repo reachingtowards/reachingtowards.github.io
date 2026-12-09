@@ -1,0 +1,173 @@
+/* Reaching Towards / Jaag Na: weekly prayer site.
+   Brand: Channel Playbook (style v2, stamp motif) and the YouTube banner.
+   Paper #f1ede2, sepia ink #665541, navy #161B28, cream #ece5d6, red accent (title plates), ochre tags. No new colours. */
+
+@font-face { font-family: "Lora"; src: url("assets/fonts/Lora-Variable.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("assets/fonts/Lora-Italic-Variable.woff2") format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Josefin"; src: url("assets/fonts/Josefin-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  --paper: #f1ede2;
+  --paper-card: #f8f4ea;
+  --ink: #262321;
+  --sepia: #665541;
+  --navy: #161b28;
+  --cream: #ece5d6;
+  --cream-soft: #cfc6b4;
+  --red: #b0432f;
+  --ochre: #d99e40;
+  --rule: #e2dccd;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 1.075rem/1.65 "Lora", Georgia, serif;
+}
+a { color: var(--sepia); text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+
+/* Language: both versions are in the page; the body class shows one. */
+body.lang-en [lang="af"], body.lang-af [lang="en"] { display: none !important; }
+
+.kicker {
+  font: 700 .78rem/1.3 "Josefin", "Trebuchet MS", sans-serif;
+  letter-spacing: .22em; text-transform: uppercase; color: var(--red);
+}
+.tagline {
+  font: 700 .82rem/1.4 "Josefin", "Trebuchet MS", sans-serif;
+  letter-spacing: .2em; text-transform: uppercase; color: var(--sepia);
+}
+
+/* ---------- Header: the banner ---------- */
+.masthead { position: relative; overflow: hidden; border-bottom: 1px solid var(--rule); }
+.masthead .rings { position: absolute; left: 50%; top: 50%; width: 1900px; height: 1900px;
+  transform: translate(-72%, -50%); pointer-events: none; }
+.masthead .inner { position: relative; display: flex; align-items: center; gap: 30px; padding: 46px 22px 40px; }
+.masthead .logo { width: 132px; height: 132px; flex: none; opacity: .93; transform: rotate(-3deg); }
+.masthead h1 { margin: 6px 0 10px; font-weight: 500; font-size: clamp(2.3rem, 6vw, 3.5rem); line-height: 1.05; color: var(--ink); }
+.masthead .redrule { width: 64px; height: 3px; background: var(--red); margin: 0 0 12px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 22px 0; position: relative; z-index: 2; }
+.topbar nav a { font: 700 .74rem "Josefin", sans-serif; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; margin-right: 18px; color: var(--sepia); }
+.topbar nav a.here { color: var(--red); }
+.langswitch { display: inline-flex; border: 1.5px solid var(--sepia); border-radius: 3px; overflow: hidden; }
+.langswitch button { all: unset; cursor: pointer; padding: 5px 12px 3px; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .14em; color: var(--sepia); }
+body.lang-en .langswitch [data-lang="en"], body.lang-af .langswitch [data-lang="af"] { background: var(--sepia); color: var(--paper-card); }
+.langswitch button:focus-visible { outline: 2px solid var(--red); outline-offset: -4px; }
+
+/* ---------- This week: the navy thumbnail panel ---------- */
+.week {
+  position: relative; margin: 38px 0 34px; padding: 40px 40px 36px; color: var(--cream);
+  background:
+    radial-gradient(circle at 88% 30%, rgba(160, 98, 30, .38), transparent 46%),
+    radial-gradient(ellipse at 50% 50%, #1b2132 0%, var(--navy) 62%, #0f131d 100%);
+  border-radius: 4px; box-shadow: 0 14px 30px -18px rgba(22, 27, 40, .55);
+}
+.week .tag { font: 700 .8rem "Josefin", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--ochre); }
+.week h2 { margin: 10px 0 18px; font-weight: 700; font-size: clamp(1.75rem, 4.6vw, 2.65rem); line-height: 1.15; color: #f5ebd4; max-width: 22ch; }
+.week .why-label { font: 700 .74rem "Josefin", sans-serif; letter-spacing: .2em; color: var(--ochre); margin-bottom: 4px; }
+.week p { margin: 0; color: var(--cream-soft); font-size: 1.06rem; max-width: 60ch; }
+.week .watermark { position: absolute; right: 22px; bottom: 18px; width: 70px; opacity: .3; }
+
+/* ---------- Prayer items: taped paper cards ---------- */
+.items { display: grid; gap: 26px; margin-bottom: 40px; }
+.card {
+  position: relative; background: var(--paper-card); padding: 26px 28px 22px;
+  box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 10px 22px -14px rgba(60, 45, 25, .45);
+}
+.card:nth-child(odd) { transform: rotate(-.45deg); }
+.card:nth-child(even) { transform: rotate(.35deg); }
+.card::before {
+  content: ""; position: absolute; top: -11px; left: 50%; width: 110px; height: 24px; margin-left: -55px;
+  background: rgba(214, 204, 170, .72); transform: rotate(-2deg);
+  box-shadow: 0 1px 2px rgba(0,0,0,.06);
+}
+.card:nth-child(even)::before { left: 24%; transform: rotate(3deg); }
+.card .place { margin-bottom: 8px; }
+.card .what { margin: 0 0 10px; }
+.card .pray { margin: 0; font-style: italic; color: var(--sepia); }
+.card .pray strong { font-style: normal; font: 700 .76rem "Josefin", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--sepia); margin-right: 6px; }
+
+/* ---------- The verse: a ruled index card with the verdict stamp ---------- */
+.verse {
+  position: relative; margin: 0 auto 46px; max-width: 640px; padding: 34px 34px 64px 44px;
+  background:
+    linear-gradient(90deg, transparent 30px, rgba(176, 67, 47, .45) 30px, rgba(176, 67, 47, .45) 31.5px, transparent 31.5px),
+    repeating-linear-gradient(180deg, transparent 0 31px, rgba(120, 150, 190, .32) 31px 32px),
+    var(--paper-card);
+  background-position: 0 0, 0 22px, 0 0;
+  box-shadow: 0 10px 22px -14px rgba(60, 45, 25, .45); transform: rotate(-.6deg);
+}
+.verse::before { content: ""; position: absolute; top: -12px; left: 18%; width: 120px; height: 26px;
+  background: rgba(214, 204, 170, .72); transform: rotate(-3deg); }
+.verse blockquote { margin: 0; font-weight: 600; font-size: 1.32rem; line-height: 1.5; }
+.verse cite { display: block; margin-top: 8px; font: 400 .98rem "Special Elite", "Courier New", monospace; font-style: normal; color: var(--sepia); }
+.verse .stamp { position: absolute; right: 22px; bottom: 16px; width: 205px; opacity: .87; transform: rotate(-4deg); mix-blend-mode: multiply; }
+
+/* ---------- Share the cards ---------- */
+h3.section { margin: 0 0 6px; font-weight: 700; font-size: 1.45rem; }
+.section-note { margin: 0 0 20px; color: var(--sepia); }
+.share { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; margin-bottom: 46px; }
+.share figure { margin: 0; background: var(--paper-card); padding: 12px 12px 14px; box-shadow: 0 10px 22px -16px rgba(60, 45, 25, .5); }
+body.lang-af .share figure:first-child { order: 2; }
+.share img { display: block; width: 100%; height: auto; }
+.share figcaption { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 12px; font-size: .95rem; }
+.btn { display: inline-block; padding: 8px 14px 6px; background: var(--sepia); color: var(--paper-card) !important;
+  font: 700 .72rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; border-radius: 2px; white-space: nowrap; }
+.btn:hover { background: var(--red); }
+
+/* ---------- Sources and how we check ---------- */
+.check { border-top: 1px solid var(--rule); padding-top: 26px; margin-bottom: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 34px; }
+.check h4 { margin: 0 0 8px; }
+.check p { margin: 0; font-size: .98rem; }
+.check ul { margin: 0; padding: 0; list-style: none; font: 400 .9rem/1.55 "Special Elite", "Courier New", monospace; }
+.check li { margin-bottom: 7px; }
+
+/* ---------- About page ---------- */
+.prose { background: var(--paper-card); padding: 34px 38px 26px; margin-bottom: 42px; box-shadow: 0 10px 22px -14px rgba(60, 45, 25, .45); }
+.prose h3 { margin: 26px 0 6px; font-size: 1.25rem; }
+.prose h3:first-child { margin-top: 0; }
+.prose p { margin: 0 0 12px; }
+.prose .not li { margin-bottom: 4px; }
+
+/* ---------- Footer: navy, like the end card ---------- */
+footer { background: var(--navy); color: var(--cream-soft); padding: 34px 0 40px; }
+footer .inner { display: flex; gap: 26px; align-items: center; }
+footer img { width: 76px; opacity: .55; flex: none; }
+footer a { color: var(--cream); }
+footer a:hover { color: var(--ochre); }
+footer .tagline { color: var(--ochre); margin-bottom: 6px; }
+footer p { margin: 0 0 4px; font-size: .97rem; }
+footer .credit { margin-top: 12px; font-size: .78rem; opacity: .7; max-width: 62ch; }
+
+@media (max-width: 640px) {
+  body { font-size: 1.02rem; }
+  .masthead .inner { flex-direction: column; align-items: flex-start; gap: 16px; padding: 26px 22px 30px; }
+  .masthead .logo { width: 92px; height: 92px; }
+  .week { padding: 30px 24px 28px; margin-left: -6px; margin-right: -6px; }
+  .week .watermark { width: 48px; }
+  .card { padding: 24px 20px 18px; }
+  .verse { padding: 30px 22px 74px 40px; }
+  .verse .stamp { width: 170px; }
+  .check { grid-template-columns: 1fr; gap: 22px; }
+  .prose { padding: 26px 22px 18px; }
+  footer .inner { flex-direction: column; align-items: flex-start; }
+  .topbar { padding: 12px 16px 0; }
+  .topbar nav a { margin-right: 10px; letter-spacing: .12em; white-space: nowrap; }
+  .langswitch .long { display: none; }
+  .langswitch button { padding: 5px 9px 3px; }
+}
+@media print {
+  .topbar, .share, .langswitch, footer img { display: none; }
+  .week { background: none; color: var(--ink); box-shadow: none; border: 1px solid var(--sepia); }
+  .week h2, .week p { color: var(--ink); }
+  .card, .verse { transform: none; box-shadow: none; border: 1px solid var(--rule); break-inside: avoid; }
+  footer { background: none; color: var(--ink); }
+  footer a { color: var(--ink); }
+}
+
+.langswitch .short { display: none; }
+@media (max-width: 640px) { .langswitch .short { display: inline; } }
