@@ -309,3 +309,24 @@ select.search { appearance: auto; cursor: pointer; }
 .submit.sent .result { color: var(--sepia); }
 .submit .hp { display: none; }
 .art-by { margin: 0 0 6px; font: 400 .95rem "Special Elite", "Courier New", monospace; color: var(--sepia); }
+
+/* ---------- Polish (Dec 2026): skip link, brand link, slim phone header, country links ---------- */
+.skip { position: absolute; left: -9999px; top: 10px; z-index: 20; padding: 8px 14px; background: var(--paper-card);
+  border: 2px solid var(--sepia); font: 700 .78rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sepia); }
+.skip:focus { left: 12px; }
+main:focus { outline: none; }
+a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.masthead .brand { margin: 6px 0 10px; font-weight: 500; font-size: clamp(2.3rem, 6vw, 3.5rem); line-height: 1.05; }
+.masthead .brand a { color: var(--ink); text-decoration: none; }
+.masthead .brand a:hover { color: var(--red); }
+.card .place a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; }
+.card .place a:hover { color: var(--sepia); }
+@media (max-width: 640px) {
+  .topbar nav a { display: inline-block; padding: 5px 0; }
+  .langswitch button { padding: 8px 10px 6px; }
+  .inner-page .masthead .inner { padding: 14px 16px 16px; gap: 14px; }
+  .inner-page .masthead .logo { width: 56px; height: 56px; }
+  .inner-page .masthead .brand { font-size: 1.75rem; margin: 2px 0 0; }
+  .inner-page .masthead .redrule, .inner-page .masthead .tagline { display: none; }
+  .inner-page .week { margin-top: 22px; }
+}
