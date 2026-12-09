@@ -37,6 +37,9 @@ content:
       - name: image
         label: Picture at the top (optional) / Prent bo-aan (opsioneel)
         type: image
+      - name: author
+        label: Writer, for a guest article (leave empty for your own) / Skrywer van 'n gasartikel (los leeg vir jou eie)
+        type: string
       - name: project
         label: Series or project (optional) / Reeks of projek (opsioneel)
         type: string

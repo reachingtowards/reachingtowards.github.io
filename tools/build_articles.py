@@ -46,6 +46,8 @@ def main():
         head += f'<h1 class="art-title">{e(meta["title"])}</h1>'
         if meta.get("summary"):
             head += f'<p class="art-summary">{e(meta["summary"])}</p>'
+        if meta.get("author"):
+            head += f'<p class="art-by">{"Deur" if lang == "af" else "By"} {e(meta["author"])}</p>'
         if meta.get("image"):
             head += f'<img class="art-image" src="{e(meta["image"])}" alt="">'
         content = markdown.markdown(body, extensions=["extra", "sane_lists", "smarty"])
@@ -59,7 +61,7 @@ def main():
         keep.add(out.name)
         index.append({"slug": md.stem, "title": meta["title"], "date": date, "language": lang,
                       "summary": meta.get("summary") or "", "image": meta.get("image") or "",
-                      "project": meta.get("project") or ""})
+                      "project": meta.get("project") or "", "author": meta.get("author") or ""})
     for old in ART.glob("*.html"):
         if old.name not in keep:
             old.unlink()
