@@ -285,3 +285,27 @@ select.search { appearance: auto; cursor: pointer; }
 .news a { font-size: .9rem; white-space: nowrap; }
 .news + .btn { border: 0; cursor: pointer; }
 @media print { .news .more { display: list-item !important; } .news + .btn { display: none; } }
+
+/* ---------- Write for us (submit.html) ---------- */
+.week .write-link { margin-top: 14px; }
+.week .write-link a { color: var(--ochre); font-weight: 600; }
+.week .write-link a:hover { color: #f5ebd4; }
+.prose ul { margin: 0 0 12px; padding-left: 20px; }
+.prose li { margin-bottom: 5px; }
+.submit .field { display: block; margin-bottom: 18px; }
+.submit .field > span { display: block; margin-bottom: 6px; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--sepia); }
+.submit .field .opt { font-weight: 400; letter-spacing: .08em; text-transform: none; font-family: "Lora", Georgia, serif; font-style: italic; }
+.submit input:not([type="checkbox"]), .submit textarea { display: block; width: 100%; padding: 10px 14px 8px; border: 1.5px solid var(--sepia); border-radius: 3px;
+  background: var(--paper); font: 400 1.02rem/1.5 "Lora", Georgia, serif; color: var(--ink); }
+.submit textarea { resize: vertical; }
+.submit input:focus, .submit textarea:focus { outline: 2px solid var(--red); outline-offset: 2px; }
+.submit select.search { margin: 0; }
+.submit .hint { margin: -10px 0 18px; font-size: .9rem; font-style: italic; color: var(--sepia); }
+.submit .tick { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 14px; font-size: .98rem; }
+.submit .tick input { margin-top: 6px; accent-color: var(--sepia); }
+.submit .hint + .btn, .submit .btn { border: 0; cursor: pointer; font-size: .8rem; padding: 11px 18px 9px; }
+.submit .btn:disabled { opacity: .55; cursor: default; }
+.submit .result { margin: 14px 0 0; font-weight: 600; color: var(--red); }
+.submit.sent .result { color: var(--sepia); }
+.submit .hp { display: none; }
+.art-by { margin: 0 0 6px; font: 400 .95rem "Special Elite", "Courier New", monospace; color: var(--sepia); }

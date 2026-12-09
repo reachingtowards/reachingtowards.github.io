@@ -23,7 +23,7 @@
 <div class="wrap inner"><img class="logo" src="assets/img/logo-sepia.png" alt="Reaching Towards Chi-Rho stamp"><div><div lang="en"><p class="kicker">Philippians 3:13</p><h1>Reaching Towards</h1><div class="redrule"></div><p class="tagline">Weekly prayer for the global church</p></div><div lang="af"><p class="kicker">Filippense 3:14</p><h1>Jaag Na</h1><div class="redrule"></div><p class="tagline">Weeklikse gebed vir die wêreldkerk</p></div></div></div>
 </header>
 <main class="wrap">
-<div lang="en"><section class="week"><p class="tag">Articles</p><h2>Articles and projects</h2><p>Longer pieces: missions, the global church, and the Bible.</p><img class="watermark" src="assets/img/logo-paper.png" alt=""></section><section class="items alist" data-lang="en" data-read="Read" data-en="English" data-af="Afrikaans"><p class="section-note">The first articles are on their way.</p></section></div><div lang="af"><section class="week"><p class="tag">Artikels</p><h2>Artikels en projekte</h2><p>Langer stukke: sending, die wêreldkerk, en die Bybel.</p><img class="watermark" src="assets/img/logo-paper.png" alt=""></section><section class="items alist" data-lang="af" data-read="Lees" data-en="Engels" data-af="Afrikaans"><p class="section-note">Die eerste artikels is op pad.</p></section></div><script>
+<div lang="en"><section class="week"><p class="tag">Articles</p><h2>Articles and projects</h2><p>Longer pieces: missions, the global church, and the Bible.</p><p class="write-link"><a href="submit.html">Want to write for us? Send us an article</a></p><img class="watermark" src="assets/img/logo-paper.png" alt=""></section><section class="items alist" data-lang="en" data-read="Read" data-en="English" data-af="Afrikaans"><p class="section-note">The first articles are on their way.</p></section></div><div lang="af"><section class="week"><p class="tag">Artikels</p><h2>Artikels en projekte</h2><p>Langer stukke: sending, die wêreldkerk, en die Bybel.</p><p class="write-link"><a href="submit.html">Wil jy vir ons skryf? Stuur vir ons &#x27;n artikel</a></p><img class="watermark" src="assets/img/logo-paper.png" alt=""></section><section class="items alist" data-lang="af" data-read="Lees" data-en="Engels" data-af="Afrikaans"><p class="section-note">Die eerste artikels is op pad.</p></section></div><script>
 {
   const M = {"en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "af": ["Januarie", "Februarie", "Maart", "April", "Mei", "Junie", "Julie", "Augustus", "September", "Oktober", "November", "Desember"]};
   const nice = (iso, l) => { const [y, m, d] = iso.split("-"); return Number(d) + " " + M[l][m - 1] + " " + y; };
@@ -36,7 +36,7 @@
       for (const a of sorted) {
         const card = document.createElement("article"); card.className = "card";
         const k = document.createElement("p"); k.className = "kicker place";
-        k.textContent = [a.project, a.date && nice(a.date, l), a.language !== l ? box.dataset[a.language] : ""].filter(Boolean).join(" · ");
+        k.textContent = [a.author, a.project, a.date && nice(a.date, l), a.language !== l ? box.dataset[a.language] : ""].filter(Boolean).join(" · ");
         const h = document.createElement("h4"); h.className = "art-list-title";
         const link = document.createElement("a"); link.href = "articles/" + encodeURIComponent(a.slug) + ".html"; link.textContent = a.title;
         h.appendChild(link);
