@@ -366,3 +366,188 @@ a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
   .newvid strong { font-size: .98rem; }
 }
 @media print { .welcome { display: none; } }
+
+/* ---------- Bible study course (study.html, Dec 2026) ---------- */
+.study-intro p + p { margin-top: 10px; }
+.study-intro .study-go { margin-top: 22px; }
+.study-intro .btn { background: var(--ochre); color: var(--navy) !important; }
+.study-intro .btn:hover { background: #f5ebd4; }
+.study-note { margin: -16px 0 22px; font-size: .92rem; font-style: italic; color: var(--sepia); }
+.study-tabs { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 26px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); scroll-margin-top: 10px; }
+.study-tabs a { font: 700 .76rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; color: var(--sepia); padding: 4px 0; }
+.study-tabs a.here { color: var(--red); box-shadow: inset 0 -2px 0 var(--red); }
+.study-loading { color: var(--sepia); font-style: italic; }
+.shead { margin: 0 0 30px; }
+.shead h2 { margin: 6px 0 12px; font-size: clamp(1.6rem, 4.2vw, 2.3rem); line-height: 1.18; }
+.smeta { margin: 0 0 4px; }
+.smeta span { font: 400 .9rem "Special Elite", "Courier New", monospace; color: var(--sepia); }
+.sbox .sh { margin: 0 0 12px; font: 700 .8rem "Josefin", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--sepia); }
+.sbox .sh span { font-weight: 400; letter-spacing: .08em; text-transform: none; font-family: "Lora", Georgia, serif; font-style: italic; }
+.sbox p { margin: 0 0 12px; }
+.sbox p:last-child { margin-bottom: 0; }
+.sq { font-style: italic; color: var(--ink); padding-left: 16px; border-left: 2px solid var(--rule); }
+.sbox.views { border-top: 3px solid var(--ochre); }
+.vtitle { font-weight: 700; }
+.vnote { font-size: .9rem; color: var(--sepia); font-style: italic; }
+.vlist, .chain, .slist { margin: 0 0 12px; padding-left: 20px; }
+.vlist li, .chain li, .slist li { margin-bottom: 8px; }
+.cword strong { font-size: 1.5rem; }
+.cword .script { font-size: 1.45rem; margin: 0 8px; color: var(--sepia); }
+.cword em { color: var(--sepia); }
+.stl { font: 700 .72rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--sepia); margin-bottom: 4px !important; }
+.trace { display: flex; flex-wrap: wrap; gap: 6px; }
+.trace span { font: 400 .86rem "Special Elite", "Courier New", monospace; padding: 2px 8px; border: 1px solid var(--rule); background: var(--paper); }
+.smem { margin-top: 10px; padding-bottom: 34px; }
+.smem blockquote { font-size: 1.12rem; }
+.sevang .kicker, .sfinish .kicker { margin-bottom: 6px; }
+.sfinish h3 { font-size: 1.1rem; margin: 0 0 10px; }
+.sfinish h3 + .tick { margin-top: 4px; }
+.snotes, .pcode, .pin { display: block; width: 100%; margin: 0 0 18px; padding: 10px 14px 8px; border: 1.5px solid var(--sepia); border-radius: 3px;
+  background: var(--paper); font: 400 1rem/1.5 "Lora", Georgia, serif; color: var(--ink); resize: vertical; }
+.pcode { font: 400 .78rem/1.4 "Special Elite", monospace; word-break: break-all; }
+.tick { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 10px; cursor: pointer; }
+.tick input { margin-top: 6px; accent-color: var(--sepia); width: 18px; height: 18px; flex: none; }
+.sfin, .study-app button.btn { border: 0; cursor: pointer; }
+.sfin:disabled { opacity: .5; cursor: default; }
+.sdone { font-weight: 600; color: var(--sepia); }
+.spager { display: flex; justify-content: space-between; margin: 22px 0 0; font: 700 .76rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.spager a { text-decoration: none; }
+.study-locked .btn { margin-top: 8px; }
+.smap h3 { margin: 22px 0 8px; font-size: 1.15rem; }
+.smap h3:first-child { margin-top: 0; }
+.smap h3 .kicker { display: block; font-size: .7rem; }
+.smap h3 small { font: 400 .85rem "Special Elite", monospace; color: var(--sepia); margin-left: 6px; }
+.dots { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; }
+.dots a, .dots span { display: inline-block; min-width: 30px; padding: 3px 2px 1px; text-align: center; font: 400 .74rem "Special Elite", monospace; text-decoration: none; border: 1px solid var(--rule); }
+.dots .d { background: var(--sepia); color: var(--paper-card); border-color: var(--sepia); }
+.dots .c { border: 2px solid var(--red); color: var(--red); font-weight: 700; }
+.dots .x { color: var(--cream-soft); }
+.dots .r { border-radius: 50%; }
+.cstats { display: flex; gap: 22px; font: 400 .9rem "Special Elite", monospace; color: var(--sepia); }
+.fcard { min-height: 220px; }
+.fcard .cfront { font-size: 1.3rem; font-weight: 600; }
+.fcard .chint, .fcard .csub { color: var(--sepia); font-style: italic; font-size: .95rem; }
+.cback { border-top: 1px dashed var(--sepia); margin-top: 16px; padding-top: 14px; }
+.cgrade { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.btn.ghost { background: transparent; color: var(--sepia) !important; box-shadow: inset 0 0 0 1.5px var(--sepia); }
+.sprog .big { font-size: 2.2rem; font-weight: 700; margin: 0 0 8px; }
+.pbar { height: 10px; background: var(--rule); margin-bottom: 22px; }
+.pbar span { display: block; height: 100%; background: var(--sepia); }
+.sprog h3 { margin: 22px 0 8px; font-size: 1.1rem; }
+.pmsg { font-weight: 600; color: var(--red); }
+@media (max-width: 640px) {
+  .study-tabs { gap: 4px 14px; }
+  .study-tabs a { font-size: .68rem; letter-spacing: .1em; }
+  .cword strong, .cword .script { font-size: 1.25rem; }
+}
+@media print { .study-tabs, .sfinish, .study-go, .study-note { display: none; } }
+.study-about { display: none; }
+.study-about .ah { font-size: 1.5rem; margin: 0 0 6px; }
+.study-about h3 { margin: 20px 0 4px; font-size: 1.12rem; }
+.study-about .btn { border: 0; cursor: pointer; margin-top: 10px; }
+body.study-new .study-about { display: block; }
+body.study-new .study-tabs, body.study-new .study-app { display: none; }
+.study-about .gains { margin: 6px 0 4px; padding-left: 22px; }
+.study-about .gains li { margin-bottom: 8px; }
+.study-about .gains li::marker { color: var(--red); }
+.study-intro h2 { max-width: 24ch; }
+.study-about .ah2 { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--rule); }
+.storymap { list-style: none; margin: 18px 0 0; padding: 0 0 0 18px; border-left: 2px solid var(--sepia); }
+.storymap > li { position: relative; margin: 0 0 10px; }
+.storymap summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; padding: 8px 12px; background: var(--paper);
+  font-weight: 700; font-size: 1.08rem; box-shadow: 0 6px 14px -12px rgba(60, 45, 25, .6); }
+.storymap summary::-webkit-details-marker { display: none; }
+.storymap summary::after { content: "+"; margin-left: auto; font: 700 1.1rem "Josefin", sans-serif; color: var(--sepia); }
+.storymap details[open] summary::after { content: "–"; }
+.storymap .eno { flex: none; width: 30px; height: 30px; margin-left: -35px; border-radius: 50%; background: var(--sepia); color: var(--paper-card);
+  display: grid; place-items: center; font: 700 .85rem "Josefin", sans-serif; padding-top: 2px; }
+.storymap .mvs { margin: 10px 0 6px; padding-left: 22px; }
+.storymap .mvs > li { margin-bottom: 10px; }
+.storymap .mvs small { font: 400 .8rem "Special Elite", monospace; color: var(--sepia); }
+.storymap .mvs ol { margin: 4px 0 0; padding-left: 20px; font-size: .95rem; color: var(--ink); }
+.storymap .mvs ol li { margin-bottom: 2px; }
+.strip { margin: 0 0 30px; background: var(--paper-card); padding: 12px 16px; box-shadow: 0 10px 22px -16px rgba(60, 45, 25, .5); }
+.strip summary { cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; list-style: none; }
+.strip summary::-webkit-details-marker { display: none; }
+.sbar { display: flex; gap: 3px; }
+.sbar span { width: 26px; height: 26px; display: grid; place-items: center; font: 700 .72rem "Josefin", sans-serif; padding-top: 2px;
+  border: 1.5px solid var(--cream-soft); color: var(--cream-soft); border-radius: 50%; }
+.sbar .past { border-color: var(--sepia); color: var(--sepia); }
+.sbar .on { background: var(--red); border-color: var(--red); color: var(--paper-card); }
+.stxt { font-size: .95rem; }
+.strip .snote { margin: 10px 0 6px; font-size: .88rem; font-style: italic; color: var(--sepia); }
+.seps { margin: 0; padding-left: 22px; font-size: .95rem; color: var(--cream-soft); }
+.seps li { margin-bottom: 3px; }
+.seps .seen { color: var(--ink); }
+.seps .seen::after { content: " ✓"; color: var(--sepia); }
+.seps .now { color: var(--red); font-weight: 700; }
+.seps .now::after { content: " ←"; }
+
+/* Bible study: help for beginners (plain story, word list, go deeper, checks) */
+.study-help { display: none; }
+body.study-helpmode .study-help { display: block; }
+body.study-helpmode .study-app, body.study-helpmode .study-about { display: none; }
+body:not(.study-started) .study-tabs { display: none; }
+.study-help h2 { margin-top: 0; }
+.study-help .lede { font-style: italic; color: var(--sepia); }
+.study-help h3 { margin: 22px 0 4px; font-size: 1.12rem; }
+.study-help .steps { padding-left: 22px; }
+.study-help .steps li { margin-bottom: 8px; }
+.study-help .steps li::marker { color: var(--red); font-weight: 700; }
+.study-help .ah { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--rule); font-size: 1.4rem; }
+.words details { border-bottom: 1px solid var(--rule); }
+.words summary { cursor: pointer; padding: 9px 2px; font-weight: 600; color: var(--ink); }
+.words summary::marker { color: var(--sepia); }
+.words p { margin: 0 0 12px; padding-left: 18px; }
+.newbox { margin: 0 0 28px; padding: 16px 20px; background: var(--paper); border-left: 4px solid var(--red); }
+.newbox .kicker { margin: 0 0 4px; }
+.newbox p { margin: 0 0 8px; }
+.storymap .ename small { display: block; font: 400 .9rem/1.4 "Lora", Georgia, serif; color: var(--sepia); margin-top: 2px; }
+.storymap .mvs-s { margin: 2px 0 4px; font-size: .95rem; font-style: italic; color: var(--sepia); }
+.storymap .mvs ol li { margin-bottom: 6px; }
+.storymap .mvs ol li span { color: var(--sepia); }
+.sonline a { margin-right: 10px; white-space: nowrap; }
+.stip { margin: -14px 0 24px; padding: 10px 14px; background: var(--paper); border: 1px dashed var(--sepia); font-size: .95rem; }
+.sbox.splain { border-top: 3px solid var(--red); }
+.swords { margin: 0 0 24px; padding: 10px 16px; background: var(--paper-card); }
+.swords > summary, .reveal > summary { cursor: pointer; font: 700 .8rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sepia); }
+.swords dl { margin: 10px 0 0; }
+.swords dt { font-weight: 700; margin-top: 8px; }
+.swords dd { margin: 0 0 4px; font-size: .95rem; }
+.reveal { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+.reveal[open] > summary { color: var(--red); }
+.outline { margin-top: 8px; }
+.outline details { margin: 0 0 8px; }
+.outline summary { cursor: pointer; }
+.outline summary small { display: block; font-style: italic; color: var(--sepia); font-size: .9rem; }
+.outline ol { margin: 6px 0 10px; padding-left: 22px; font-size: .95rem; }
+.outline li { margin-bottom: 5px; }
+.deeper { margin: 10px 0 0; }
+.deeper > summary { cursor: pointer; list-style: none; padding: 14px 18px; background: var(--paper); border: 1.5px solid var(--sepia); font: 700 .9rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sepia); }
+.deeper > summary::-webkit-details-marker { display: none; }
+.deeper > summary::before { content: "+ "; }
+.deeper[open] > summary::before { content: "– "; }
+.deeper > summary span { display: block; margin-top: 3px; font: italic 400 .9rem "Lora", Georgia, serif; letter-spacing: 0; text-transform: none; }
+.deeper[open] > summary { margin-bottom: 18px; }
+.sbox.sckpt { border-top: 3px solid var(--red); background: var(--paper); }
+.deeper > section { margin-bottom: 26px; }
+.sprint { margin: 0 0 10px; }
+.sprint .btn { border: 0; cursor: pointer; }
+@media print {
+  .masthead, .topbar, footer, .skip, .study-intro, .study-note, .study-tabs, .study-about, .study-help, .strip, .sfinish .tick, .sfin, .sprint, .spager, .sfinish h3, .snotes:placeholder-shown { display: none !important; }
+  body, .card, .sbox, .verse, .prose { background: #fff !important; box-shadow: none !important; }
+  .sbox, .verse { break-inside: avoid-page; border: 1px solid #bbb; }
+  .sbox::before, .verse::before { display: none !important; }
+  .deeper > summary, .swords > summary, .reveal > summary { border: 0; padding: 0; }
+  a[href^="http"]::after { content: ""; }
+}
+.dots .o { color: var(--sepia); }
+.pmsg2 { font-weight: 600; color: var(--red); }
+.study-licence { margin: 30px 0 0; font-size: .85rem; color: var(--sepia); font-style: italic; }
+.sfind label { display: block; font: 700 .8rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sepia); margin-bottom: 6px; }
+.sfind input { display: block; width: 100%; padding: 10px 14px 8px; border: 1.5px solid var(--sepia); border-radius: 3px; background: var(--paper); font: 400 1rem "Lora", Georgia, serif; color: var(--ink); }
+.sres { margin: 10px 0 24px; padding-left: 0; list-style: none; }
+.sres li { padding: 6px 0; border-bottom: 1px solid var(--rule); }
+.sres small { color: var(--sepia); font-family: "Special Elite", monospace; }
+.sres em { color: var(--sepia); }
+.scheese { font-size: .9rem; font-style: italic; color: var(--sepia); max-width: 60ch; }

@@ -1,4 +1,46 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Disallow: /study
+
+User-agent: ClaudeBot
+Disallow: /study
+
+User-agent: anthropic-ai
+Disallow: /study
+
+User-agent: CCBot
+Disallow: /study
+
+User-agent: Google-Extended
+Disallow: /study
+
+User-agent: Applebot-Extended
+Disallow: /study
+
+User-agent: PerplexityBot
+Disallow: /study
+
+User-agent: Bytespider
+Disallow: /study
+
+User-agent: meta-externalagent
+Disallow: /study
+
+User-agent: Amazonbot
+Disallow: /study
+
+User-agent: cohere-ai
+Disallow: /study
+
+User-agent: Diffbot
+Disallow: /study
+
+User-agent: Omgilibot
+Disallow: /study
+
+User-agent: Timpibot
+Disallow: /study
+
 Sitemap: https://reachingtowards.org/sitemap.xml
