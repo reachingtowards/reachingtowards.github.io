@@ -51,7 +51,8 @@ body.lang-en [lang="af"], body.lang-af [lang="en"] { display: none !important; }
 .masthead h1 { margin: 6px 0 10px; font-weight: 500; font-size: clamp(2.3rem, 6vw, 3.5rem); line-height: 1.05; color: var(--ink); }
 .masthead .redrule { width: 64px; height: 3px; background: var(--red); margin: 0 0 12px; }
 .topbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 22px 0; position: relative; z-index: 2; }
-.topbar nav a { font: 700 .74rem "Josefin", sans-serif; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; margin-right: 18px; color: var(--sepia); }
+.topbar nav > div { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.topbar nav a { font: 700 .74rem "Josefin", sans-serif; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; color: var(--sepia); }
 .topbar nav a.here { color: var(--red); }
 .langswitch { display: inline-flex; border: 1.5px solid var(--sepia); border-radius: 3px; overflow: hidden; }
 .langswitch button { all: unset; cursor: pointer; padding: 5px 12px 3px; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .14em; color: var(--sepia); }
@@ -133,6 +134,24 @@ body.lang-af .share figure:first-child { order: 2; }
 .prose p { margin: 0 0 12px; }
 .prose .not li { margin-bottom: 4px; }
 
+/* ---------- Past weeks and corrections ---------- */
+.search { display: block; width: 100%; margin: 0 0 26px; padding: 14px 18px 12px; border: 1.5px solid var(--sepia); border-radius: 3px;
+  background: var(--paper-card); font: 400 1.05rem "Lora", Georgia, serif; color: var(--ink); }
+.search:focus { outline: 2px solid var(--red); outline-offset: 2px; }
+.nomatch { color: var(--sepia); font-style: italic; }
+.arch h4 { margin: 0 0 10px; font-size: 1.3rem; line-height: 1.3; }
+.arch h4 a { color: var(--ink); text-decoration: none; }
+.arch h4 a:hover { color: var(--red); }
+.arch-items { margin: 0 0 16px; padding-left: 18px; font-size: .98rem; }
+.arch-items li { margin-bottom: 4px; }
+.corr .entry { border-top: 1px solid var(--rule); padding-top: 14px; margin-top: 14px; }
+.corr .entry:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+.corr .entry .kicker { margin-bottom: 6px; }
+.corr .empty { color: var(--sepia); font-style: italic; }
+.outcome { font: 700 .7rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; padding: 2px 7px 1px; border: 1.5px solid currentColor; border-radius: 2px; margin-right: 6px; }
+.o-right { color: var(--ink); } .o-partly-right { color: var(--sepia); } .o-wrong { color: var(--red); } .o-too-early { color: var(--sepia); opacity: .7; }
+.week p + p { margin-top: 10px; }
+
 /* ---------- Footer: navy, like the end card ---------- */
 footer { background: var(--navy); color: var(--cream-soft); padding: 34px 0 40px; }
 footer .inner { display: flex; gap: 26px; align-items: center; }
@@ -156,7 +175,10 @@ footer .credit { margin-top: 12px; font-size: .78rem; opacity: .7; max-width: 62
   .prose { padding: 26px 22px 18px; }
   footer .inner { flex-direction: column; align-items: flex-start; }
   .topbar { padding: 12px 16px 0; }
-  .topbar nav a { margin-right: 10px; letter-spacing: .12em; white-space: nowrap; }
+  .topbar { align-items: flex-start; }
+  .topbar nav { max-width: 74%; }
+  .topbar nav > div { gap: 8px 14px; }
+  .topbar nav a { letter-spacing: .1em; white-space: nowrap; font-size: .68rem; }
   .langswitch .long { display: none; }
   .langswitch button { padding: 5px 9px 3px; }
 }
