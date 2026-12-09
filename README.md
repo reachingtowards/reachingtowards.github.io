@@ -1,6 +1,6 @@
 # Reaching Towards · Jaag Na: weekly prayer
 
-**https://reachingtowards.github.io**
+**https://reachingtowards.org**
 
 Weekly prayer for the global church, in English and Afrikaans. Weeklikse gebed vir die wêreldkerk.
 
