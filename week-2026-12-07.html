@@ -3,6 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var t = null, m = window.matchMedia && matchMedia("(prefers-color-scheme: dark)");
+  try { t = localStorage.getItem("rt-theme"); } catch (e) {}
+  document.documentElement.setAttribute("data-theme", t || (m && m.matches ? "dark" : "light"));
+})();
+</script>
 <title>Week of 7 December 2026 · Reaching Towards · Jaag Na</title>
 <meta name="description" content="God&#x27;s Word keeps moving, even through war and pressure. Prayer for the week of 7 December 2026. / God se Woord hou aan beweeg, selfs deur oorlog en druk.">
 <meta property="og:title" content="Week of 7 December 2026 · Reaching Towards · Jaag Na">
@@ -19,17 +26,18 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#f1ede2">
 <link rel="preload" href="assets/fonts/Lora-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=173322de">
+<link rel="stylesheet" href="style.css?v=8b36960f">
 </head>
-<body class="lang-en inner-page">
+<body class="lang-en inner-page bg-globe">
+<div class="bgfx" aria-hidden="true"><div class="bg-globe"><svg class="globe" viewBox="-320 -320 640 640"><g fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-18)"><circle r="300"/><line x1="-300" x2="300" y1="0" y2="0"/><line x1="-281" x2="281" y1="-104" y2="-104"/><line x1="-281" x2="281" y1="104" y2="104"/><line x1="-230" x2="230" y1="-193" y2="-193"/><line x1="-230" x2="230" y1="193" y2="193"/><line x1="-150" x2="150" y1="-260" y2="-260"/><line x1="-150" x2="150" y1="260" y2="260"/><ellipse class="mer" style="animation-delay:-0s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-4s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-8s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-12s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-16s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-20s" rx="300" ry="300"/><line x1="0" x2="0" y1="-330" y2="330" stroke-dasharray="7 9"/></g></svg></div></div>
 <div lang="en"><a class="skip" href="#main">Skip to content</a></div><div lang="af"><a class="skip" href="#main">Gaan na die inhoud</a></div>
 <header class="masthead"><svg class="rings" viewBox="0 0 1900 1900" aria-hidden="true">
-<g fill="none" stroke="#ddd3bd" stroke-width="1.6">
-<circle cx="950" cy="950" r="150"/><circle cx="950" cy="950" r="260" stroke-dasharray="7 9"/>
-<circle cx="950" cy="950" r="390"/><circle cx="950" cy="950" r="540" stroke-dasharray="7 9"/>
-<circle cx="950" cy="950" r="710"/><circle cx="950" cy="950" r="900" stroke-dasharray="7 9"/></g></svg>
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<circle cx="950" cy="950" r="150"/><circle class="turn" cx="950" cy="950" r="260" stroke-dasharray="7 9"/>
+<circle cx="950" cy="950" r="390"/><circle class="turn back" cx="950" cy="950" r="540" stroke-dasharray="7 9"/>
+<circle cx="950" cy="950" r="710"/><circle class="turn" cx="950" cy="950" r="900" stroke-dasharray="7 9"/></g></svg>
 <div class="topbar"><nav><div lang="en"><a href="./" class="">This week</a><a href="archive.html" class="here">Past weeks</a><a href="countries.html" class="">Countries</a><a href="study.html" class="">Bible study</a><a href="videos.html" class="">Videos</a><a href="articles.html" class="">Articles</a><a href="corrections.html" class="">Corrections</a><a href="about.html" class="">About</a></div><div lang="af"><a href="./" class="">Hierdie week</a><a href="archive.html" class="here">Vorige weke</a><a href="countries.html" class="">Lande</a><a href="study.html" class="">Bybelstudie</a><a href="videos.html" class="">Video&#x27;s</a><a href="articles.html" class="">Artikels</a><a href="corrections.html" class="">Regstellings</a><a href="about.html" class="">Oor ons</a></div></nav>
-<div class="langswitch" role="group" aria-label="Language / Taal"><button data-lang="en"><span class="long">English</span><span class="short">EN</span></button><button data-lang="af"><span class="long">Afrikaans</span><span class="short">AF</span></button></div></div>
+<div class="switches"><button class="themeswitch" type="button" aria-pressed="false"><span class="vh" lang="en">Dark mode</span><span class="vh" lang="af">Donker modus</span><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button><div class="langswitch" role="group" aria-label="Language / Taal"><button data-lang="en"><span class="long">English</span><span class="short">EN</span></button><button data-lang="af"><span class="long">Afrikaans</span><span class="short">AF</span></button></div></div></div>
 <div class="wrap inner"><img class="logo" src="assets/img/logo-sepia.png" alt="Reaching Towards Chi-Rho stamp"><div><div lang="en"><p class="kicker">Philippians 3:13</p><p class="brand"><a href="./">Reaching Towards</a></p><div class="redrule"></div><p class="tagline">Weekly prayer for the global church</p></div><div lang="af"><p class="kicker">Filippense 3:14</p><p class="brand"><a href="./">Jaag Na</a></p><div class="redrule"></div><p class="tagline">Weeklikse gebed vir die wêreldkerk</p></div></div></div>
 </header>
 <main class="wrap" id="main" tabindex="-1">
@@ -79,6 +87,21 @@
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-lang]"), function (btn) {
     btn.addEventListener("click", function () { set(btn.getAttribute("data-lang")); });
+  });
+  // Dark mode switch
+  var m = window.matchMedia && matchMedia("(prefers-color-scheme: dark)"), tb = document.querySelector(".themeswitch"),
+      meta = document.querySelector('meta[name="theme-color"]');
+  function theme(t, keep) {
+    h.setAttribute("data-theme", t);
+    if (tb) tb.setAttribute("aria-pressed", t === "dark" ? "true" : "false");
+    if (meta) meta.setAttribute("content", t === "dark" ? "#0f131d" : "#f1ede2");
+    if (keep) { try { localStorage.setItem("rt-theme", t); } catch (e) {} }
+  }
+  theme(h.getAttribute("data-theme") || "light");
+  if (tb) tb.addEventListener("click", function () { theme(h.getAttribute("data-theme") === "dark" ? "light" : "dark", true); });
+  if (m && m.addEventListener) m.addEventListener("change", function (ev) {
+    var kept = null; try { kept = localStorage.getItem("rt-theme"); } catch (e) {}
+    if (!kept) theme(ev.matches ? "dark" : "light");
   });
 })();
 </script>

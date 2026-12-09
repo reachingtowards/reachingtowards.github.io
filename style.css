@@ -551,3 +551,91 @@ body:not(.study-started) .study-tabs { display: none; }
 .sres small { color: var(--sepia); font-family: "Special Elite", monospace; }
 .sres em { color: var(--sepia); }
 .scheese { font-size: .9rem; font-style: italic; color: var(--sepia); max-width: 60ch; }
+
+/* ---------- Dark mode and the moving background (Dec 2026) ----------
+   Dark mode uses the brand's own navy, cream and ochre (the red and sepia are lightened so they read on navy).
+   The script in <head> sets html[data-theme]; the switch sits next to the language buttons. */
+:root { color-scheme: light; --ring: #ddd3bd; --tape: rgba(214, 204, 170, .72); --shade: rgba(60, 45, 25, .45); --head: #f5ebd4; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f131d; --paper-card: #1b2132; --ink: #ece5d6; --sepia: #b3a389; --red: #d9705a;
+  --rule: #2b3346; --cream-soft: #cfc6b4; --ring: #263049; --tape: rgba(214, 204, 170, .28); --shade: rgba(0, 0, 0, .6);
+}
+.masthead .rings, .bgfx { color: var(--ring); }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.switches { display: flex; align-items: center; gap: 10px; flex: none; }
+.themeswitch { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; width: 32px; height: 30px;
+  border: 1.5px solid var(--sepia); border-radius: 3px; color: var(--sepia); }
+.themeswitch svg { width: 17px; height: 17px; fill: currentColor; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.themeswitch .sun path { fill: none; }
+.themeswitch .sun, [data-theme="dark"] .themeswitch .moon { display: none; }
+[data-theme="dark"] .themeswitch .sun { display: block; }
+.themeswitch:hover { color: var(--red); border-color: var(--red); }
+.themeswitch:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 640px) { .themeswitch { width: 34px; height: 34px; } .switches { gap: 8px; } }
+
+/* Dark mode: things that had a fixed light colour */
+[data-theme="dark"] .card::before, [data-theme="dark"] .verse::before { background: var(--tape); }
+[data-theme="dark"] .card, [data-theme="dark"] .prose, [data-theme="dark"] .vcard, [data-theme="dark"] .door,
+[data-theme="dark"] .newvid, [data-theme="dark"] .share figure, [data-theme="dark"] .strip { box-shadow: 0 1px 0 rgba(255,255,255,.03) inset, 0 12px 24px -14px var(--shade); }
+[data-theme="dark"] .verse { --ink: #262321; --sepia: #665541; color: var(--ink); background-color: #f8f4ea; }
+[data-theme="dark"] .masthead { border-bottom-color: var(--rule); }
+[data-theme="dark"] .masthead .logo { filter: invert(.86) sepia(.35) brightness(1.05); opacity: .85; }
+[data-theme="dark"] .week { box-shadow: 0 0 0 1px #262f44, 0 18px 34px -20px #000; }
+[data-theme="dark"] footer { background: #0b0e16; border-top: 1px solid var(--rule); }
+[data-theme="dark"] .r0 { background: #4a5a80; } [data-theme="dark"] .r5 { background: #ece5d6; } [data-theme="dark"] .r6 { background: #5d5546; }
+[data-theme="dark"] .btn { color: #161b28 !important; }
+[data-theme="dark"] .btn.ghost { color: var(--sepia) !important; }
+[data-theme="dark"] .btn.ghost:hover { color: #161b28 !important; }
+[data-theme="dark"] .dots .d, [data-theme="dark"] .storymap .eno, [data-theme="dark"] .sbar .on,
+[data-theme="dark"] body.lang-en .langswitch [data-lang="en"], [data-theme="dark"] body.lang-af .langswitch [data-lang="af"] { color: #161b28; }
+[data-theme="dark"] .dots .x { color: #5d6478; }
+[data-theme="dark"] img.art-image, [data-theme="dark"] .art-body img { filter: brightness(.92); }
+@media print { :root[data-theme="dark"] { --paper: #f1ede2; --paper-card: #f8f4ea; --ink: #262321; --sepia: #665541; --red: #b0432f; --rule: #e2dccd; } .bgfx, .themeswitch { display: none !important; } }
+
+/* The moving background: one fixed layer behind the page. Only transform and opacity move, so phones stay smooth. */
+.bgfx { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.bgfx > div { position: absolute; inset: 0; display: none; }
+.bg-rings .bg-rings, .bg-light .bg-light, .bg-globe .bg-globe { display: block; }
+.turn { transform-box: fill-box; transform-origin: center; animation: rt-turn 240s linear infinite; }
+.turn.back { animation-direction: reverse; animation-duration: 300s; }
+@keyframes rt-turn { to { transform: rotate(360deg); } }
+
+/* 1. Turning rings: the banner's rings, large and faint, slowly turning behind the page */
+.bgrings { position: absolute; width: 1500px; height: 1500px; right: -620px; top: 38vh; opacity: .75; }
+.bgrings .turn { animation-duration: 180s; }
+@media (max-width: 640px) { .bgrings { width: 1100px; height: 1100px; right: -640px; top: 50vh; } }
+
+/* 2. Window light: paper grain, with warm light drifting slowly across it */
+.bg-light::before { content: ""; position: absolute; inset: 0; opacity: .45;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4  0 0 0 0 .33  0 0 0 0 .25  0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+[data-theme="dark"] .bg-light::before { opacity: .3; }
+.bg-light i { position: absolute; width: 90vmax; height: 90vmax; border-radius: 50%; will-change: transform; }
+.bg-light i:first-child { left: -30vmax; top: -25vmax; background: radial-gradient(closest-side, rgba(217, 158, 64, .22), transparent);
+  animation: rt-drift 46s ease-in-out infinite alternate; }
+.bg-light i:last-child { right: -35vmax; bottom: -40vmax; background: radial-gradient(closest-side, rgba(176, 67, 47, .12), transparent);
+  animation: rt-drift 62s ease-in-out infinite alternate-reverse; }
+[data-theme="dark"] .bg-light i:first-child { background: radial-gradient(closest-side, rgba(217, 158, 64, .13), transparent); }
+[data-theme="dark"] .bg-light i:last-child { background: radial-gradient(closest-side, rgba(90, 110, 170, .16), transparent); }
+@keyframes rt-drift { from { transform: translate(0, 0) scale(1); } to { transform: translate(28vw, 22vh) scale(1.15); } }
+
+/* 3. Globe: a faint globe of ring lines, slowly turning (for the world church) */
+.globe { position: absolute; width: 980px; height: 980px; right: -300px; top: 30vh; opacity: .8; }
+.globe .mer { transform-box: fill-box; transform-origin: center; animation: rt-spin 24s infinite; }
+@keyframes rt-spin {
+  0% { transform: scaleX(0); animation-timing-function: ease-out; }
+  50% { transform: scaleX(1); animation-timing-function: ease-in; }
+  100% { transform: scaleX(0); }
+}
+@media (max-width: 640px) { .globe { width: 640px; height: 640px; right: -280px; top: 48vh; } }
+
+/* Visitors who ask their phone or computer for less motion get a still background */
+@media (prefers-reduced-motion: reduce) {
+  .turn, .bg-light i, .globe .mer { animation: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .globe .mer:nth-of-type(1) { transform: scaleX(.26); } .globe .mer:nth-of-type(2) { transform: scaleX(.5); }
+  .globe .mer:nth-of-type(3) { transform: scaleX(.71); } .globe .mer:nth-of-type(4) { transform: scaleX(.87); }
+  .globe .mer:nth-of-type(5) { transform: scaleX(.97); } .globe .mer:nth-of-type(6) { transform: scaleX(0); }
+}
+.bg-none .turn { animation: none; }
