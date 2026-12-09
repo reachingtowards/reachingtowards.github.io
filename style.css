@@ -332,3 +332,37 @@ a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
   .inner-page .masthead .redrule, .inner-page .masthead .tagline { display: none; }
   .inner-page .week { margin-top: 22px; }
 }
+
+/* ---------- Home page welcome (Dec 2026): what the site is, buttons, doorways, newest video ---------- */
+.welcome { margin: 34px 0 6px; }
+.welcome h2 { margin: 6px 0 14px; font-weight: 700; font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.15; max-width: 24ch; }
+.welcome > p:not(.kicker):not(.cta) { margin: 0 0 10px; max-width: 62ch; font-size: 1.1rem; }
+.welcome .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 30px; }
+.btn.big { font-size: .8rem; padding: 12px 18px 10px; }
+.btn.ghost { background: transparent; color: var(--sepia) !important; box-shadow: inset 0 0 0 1.5px var(--sepia); }
+.btn.ghost:hover { background: var(--sepia); color: var(--paper-card) !important; }
+.doors { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.door { display: block; padding: 16px 16px 14px; background: var(--paper-card); text-decoration: none; color: var(--ink);
+  border-top: 3px solid var(--red); box-shadow: 0 10px 22px -16px rgba(60, 45, 25, .5); transition: transform .15s; }
+.door:hover { transform: translateY(-2px); color: var(--ink); }
+.door-t { display: block; margin-bottom: 6px; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--sepia); }
+.door-t::after { content: "\00a0→"; }
+.door-x { display: block; font-size: .93rem; line-height: 1.45; }
+.newvid { display: flex; align-items: center; gap: 16px; margin-top: 16px; padding: 10px; background: var(--paper-card); text-decoration: none;
+  color: var(--ink); box-shadow: 0 10px 22px -16px rgba(60, 45, 25, .5); }
+.newvid[hidden] { display: none; }
+.newvid img { width: 160px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; flex: none; background: var(--navy); }
+.newvid .kicker { display: block; margin-bottom: 4px; }
+.newvid strong { font-size: 1.08rem; line-height: 1.3; }
+.newvid:hover strong { color: var(--red); }
+#this-week { scroll-margin-top: 10px; }
+@media (max-width: 760px) { .doors { grid-template-columns: 1fr 1fr; gap: 12px; } }
+@media (max-width: 640px) {
+  .welcome { margin-top: 24px; }
+  .welcome .cta .btn { flex: 1 1 100%; text-align: center; }
+  .door { padding: 13px 13px 11px; }
+  .door-x { font-size: .88rem; }
+  .newvid img { width: 112px; }
+  .newvid strong { font-size: .98rem; }
+}
+@media print { .welcome { display: none; } }
