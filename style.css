@@ -653,3 +653,10 @@ body:not(.study-started) .study-tabs { display: none; }
   .globe .mer:nth-of-type(5) { transform: scaleX(.97); } .globe .mer:nth-of-type(6) { transform: scaleX(0); }
 }
 .bg-none .turn { animation: none; }
+
+/* ---------- Follow along (home page and About) ---------- */
+.follow { display: flex; align-items: center; justify-content: space-between; gap: 18px 24px; flex-wrap: wrap;
+  margin: 30px 0 34px; padding: 18px 22px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.follow h3 { margin: 0 0 2px; font-size: 1.2rem; }
+.follow p { margin: 0; font-size: .95rem; color: var(--sepia); }
+.follow .follow-links { display: flex; flex-wrap: wrap; gap: 8px; }
