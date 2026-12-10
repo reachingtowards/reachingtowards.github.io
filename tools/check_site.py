@@ -24,7 +24,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import unquote, urlsplit
 
 MAIN = ["index.html", "archive.html", "countries.html", "news.html", "study.html", "videos.html",
-        "articles.html", "submit.html", "corrections.html", "about.html"]
+        "articles.html", "submit.html", "corrections.html", "about.html", "how-we-work.html"]
 SKIP = {"article-template.html"}  # the layout the articles are poured into, not a page
 SCRIPT = re.compile(r"<script\b.*?</script>", re.S)
 LINK = re.compile(r"""\s(?:href|src)=["']([^"']+)["']""")
@@ -48,6 +48,7 @@ def check(root, problems):
             problems.append(f"Missing file: {f}")
 
     has_articles = (root / "articles").is_dir()
+    has_videos = (root / "videos").is_dir()  # the video list and thumbnails live only in the website repository
     for rel, p in html_pages(root):
         doc = p.read_text(encoding="utf-8")
         bare = SCRIPT.sub("", doc)
@@ -84,6 +85,8 @@ def check(root, problems):
                 problems.append(f"{rel}: link leaves the site: {link}")
             elif rel_target.startswith("articles/") and not has_articles:
                 continue  # articles live only in the website repository
+            elif rel_target.startswith("videos/") and not has_videos:
+                continue
             elif not target.exists():
                 problems.append(f"{rel}: broken link or picture: {link}")
 

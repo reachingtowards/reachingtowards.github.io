@@ -1,6 +1,11 @@
-# Updates the Videos page twice a day from both YouTube channels' public feeds. Free, no AI.
+# Updates the Videos page twice a day from both YouTube channels' public feeds, and writes the cards into
+# videos.html and af/videos.html so the page needs no script. After the Monday publish replaces those pages,
+# it only refills the cards from the saved list. Free, no AI.
 name: Update video list
 on:
+  push:
+    branches: [main]
+    paths: ["videos.html", "af/videos.html"]
   schedule:
     - cron: "37 5,15 * * *"
   workflow_dispatch: {}
@@ -14,11 +19,11 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/fetch_videos.py
+      - run: python3 tools/fetch_videos.py ${{ github.event_name == 'push' && '--html-only' || '' }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add videos
+          git add videos videos.html af/videos.html
           git diff --cached --quiet && exit 0
           git commit -m "Update video list"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 10; done
