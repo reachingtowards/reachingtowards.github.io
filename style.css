@@ -680,3 +680,9 @@ body:not(.study-started) .study-tabs { display: none; }
 .follow h3 { margin: 0 0 2px; font-size: 1.2rem; }
 .follow p { margin: 0; font-size: .95rem; color: var(--sepia); }
 .follow .follow-links { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* News page (news.html): month cards of short news lines, and the small pop culture part */
+.newslist .nmonth .news li { margin-bottom: 14px !important; }
+.newslist .ndate a { white-space: normal; }
+.newslist li[hidden], .newslist .nmonth[hidden] { display: none !important; }
+.welcome .way .door-t { letter-spacing: .12em; }
