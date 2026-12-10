@@ -3,44 +3,59 @@ Allow: /
 
 User-agent: GPTBot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: ClaudeBot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: anthropic-ai
 Disallow: /study
+Disallow: /af/study
 
 User-agent: CCBot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Google-Extended
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Applebot-Extended
 Disallow: /study
+Disallow: /af/study
 
 User-agent: PerplexityBot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Bytespider
 Disallow: /study
+Disallow: /af/study
 
 User-agent: meta-externalagent
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Amazonbot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: cohere-ai
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Diffbot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Omgilibot
 Disallow: /study
+Disallow: /af/study
 
 User-agent: Timpibot
 Disallow: /study
+Disallow: /af/study
 
 Sitemap: https://reachingtowards.org/sitemap.xml
+Sitemap: https://reachingtowards.org/articles/sitemap.xml

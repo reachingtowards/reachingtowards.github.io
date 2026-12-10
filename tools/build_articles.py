@@ -1,7 +1,8 @@
 """Turn the articles written in the editor (articles/*.md) into web pages.
 
 For each article that is not a draft, fills article-template.html (made by the weekly site
-build) and writes articles/<name>.html. Also writes articles/index.json for the Articles page.
+build) and writes articles/<name>.html. Also writes articles/index.json for the Articles page and
+articles/sitemap.xml for search engines (robots.txt points to it).
 Runs automatically whenever an article or the template changes."""
 import html
 import json
@@ -12,6 +13,7 @@ import markdown
 import yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = "https://reachingtowards.org/"
 ART = ROOT / "articles"
 MONTHS = {"en": ["January", "February", "March", "April", "May", "June", "July", "August", "September",
                  "October", "November", "December"],
@@ -57,9 +59,27 @@ def main():
         if meta.get("image"):
             head += f'<img class="art-image" src="{e(meta["image"])}" alt="">'
         content = markdown.markdown(body, extensions=["extra", "sane_lists", "smarty"])
+        image = absolute(meta.get("image") or ("cards/jaag-na.jpg" if lang == "af" else "cards/reaching-towards.jpg"))
+        # Tells search engines this page is an article: headline, date, language, picture and who wrote it.
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": str(meta["title"])[:110],
+              "inLanguage": lang, "image": image, "url": SITE + f"articles/{md.stem}.html",
+              "mainEntityOfPage": SITE + f"articles/{md.stem}.html",
+              "author": ({"@type": "Person", "name": str(meta["author"])} if meta.get("author")
+                         else {"@type": "Organization", "name": "Reaching Towards", "url": SITE}),
+              "publisher": {"@type": "Organization", "name": "Reaching Towards", "url": SITE,
+                            "logo": {"@type": "ImageObject", "url": SITE + "assets/img/logo-sepia.png"}}}
+        if date:
+            ld["datePublished"] = date
+        if meta.get("summary"):
+            ld["description"] = str(meta["summary"])
+        if meta.get("project"):
+            ld["isPartOf"] = {"@type": "CreativeWorkSeries", "name": str(meta["project"])}
+        jsonld = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
         page = (template.replace("{{TITLE}}", e(meta["title"]))
                 .replace("{{DESCRIPTION}}", e(meta.get("summary") or meta["title"]))
-                .replace("{{IMAGE}}", e(absolute(meta.get("image") or "cards/reaching-towards.jpg")))
+                .replace("{{SLUG}}", e(md.stem))
+                .replace("{{JSONLD}}", jsonld)
+                .replace("{{IMAGE}}", e(image))
                 .replace("{{LANG}}", lang)
                 .replace("{{ARTICLE}}", f'<header class="art-head">{head}</header><div class="art-body">{content}</div>'))
         out = ART / f"{md.stem}.html"
@@ -73,6 +93,11 @@ def main():
             old.unlink()
     index.sort(key=lambda a: a["date"], reverse=True)
     (ART / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ART / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join("<url><loc>" + SITE + "articles/" + a["slug"] + ".html</loc>"
+                  + ("<lastmod>" + a["date"] + "</lastmod>" if a["date"] else "") + "</url>\n" for a in index)
+        + "</urlset>\n", encoding="utf-8")
     print(len(index), "articles published")
 
 

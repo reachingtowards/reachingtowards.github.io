@@ -5,27 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 (function () {
+  var h = document.documentElement, pl = h.getAttribute("data-page-lang");
+  h.className += " js";
+  if (pl) {
+    var q = (location.search.match(/[?&]lang=(en|af)/) || [])[1], s = null;
+    try { s = localStorage.getItem("rt-lang"); if (q) localStorage.setItem("rt-lang", q); } catch (e) {}
+    var want = q || (pl === "en" ? s || ((navigator.language || "").toLowerCase().indexOf("af") === 0 ? "af" : "en") : pl);
+    if (want !== pl) { location.replace(h.getAttribute("data-alt") + location.hash); return; }
+  }
   var t = null, m = window.matchMedia && matchMedia("(prefers-color-scheme: dark)");
   try { t = localStorage.getItem("rt-theme"); } catch (e) {}
-  document.documentElement.setAttribute("data-theme", t || (m && m.matches ? "dark" : "light"));
+  h.setAttribute("data-theme", t || (m && m.matches ? "dark" : "light"));
 })();
 </script>
 <title>Terwyl julle gaan: ses maniere om aan sending deel te neem · Reaching Towards · Jaag Na</title>
 <base href="../">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Terwyl julle gaan: ses maniere om aan sending deel te neem", "inLanguage": "af", "image": "https://reachingtowards.org/cards/jaag-na.jpg", "url": "https://reachingtowards.org/articles/ses-maniere-om-aan-sending-deel-te-neem.html", "mainEntityOfPage": "https://reachingtowards.org/articles/ses-maniere-om-aan-sending-deel-te-neem.html", "author": {"@type": "Organization", "name": "Reaching Towards", "url": "https://reachingtowards.org/"}, "publisher": {"@type": "Organization", "name": "Reaching Towards", "url": "https://reachingtowards.org/", "logo": {"@type": "ImageObject", "url": "https://reachingtowards.org/assets/img/logo-sepia.png"}}, "datePublished": "2026-11-21", "description": "Jesus se hoofbevel is nie 'gaan' nie, maar 'maak dissipels', terwyl jy gaan. Ses maniere om aan God se sending deel te neem, en die meeste kos niks.", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Die kerk het geskuif"}}</script>
 <meta name="description" content="Jesus se hoofbevel is nie &#x27;gaan&#x27; nie, maar &#x27;maak dissipels&#x27;, terwyl jy gaan. Ses maniere om aan God se sending deel te neem, en die meeste kos niks.">
 <meta property="og:title" content="Terwyl julle gaan: ses maniere om aan sending deel te neem · Reaching Towards · Jaag Na">
 <meta property="og:description" content="Jesus se hoofbevel is nie &#x27;gaan&#x27; nie, maar &#x27;maak dissipels&#x27;, terwyl jy gaan. Ses maniere om aan God se sending deel te neem, en die meeste kos niks.">
-<meta property="og:image" content="https://reachingtowards.org/cards/reaching-towards.jpg">
+<meta property="og:image" content="https://reachingtowards.org/cards/jaag-na.jpg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Reaching Towards · Jaag Na">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://reachingtowards.org/articles/ses-maniere-om-aan-sending-deel-te-neem.html">
+<meta property="og:url" content="https://reachingtowards.org/articles/ses-maniere-om-aan-sending-deel-te-neem.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#f1ede2">
 <link rel="preload" href="assets/fonts/Lora-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=fba20e23">
+<link rel="stylesheet" href="style.css?v=27e466a5">
 </head>
 <body class="lang-en inner-page bg-globe">
 <div class="bgfx" aria-hidden="true"><div class="bg-globe"><svg class="globe" viewBox="-320 -320 640 640"><g fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-18)"><circle r="300"/><line x1="-300" x2="300" y1="0" y2="0"/><line x1="-281" x2="281" y1="-104" y2="-104"/><line x1="-281" x2="281" y1="104" y2="104"/><line x1="-230" x2="230" y1="-193" y2="-193"/><line x1="-230" x2="230" y1="193" y2="193"/><line x1="-150" x2="150" y1="-260" y2="-260"/><line x1="-150" x2="150" y1="260" y2="260"/><ellipse class="mer" style="animation-delay:-0s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-4s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-8s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-12s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-16s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-20s" rx="300" ry="300"/><line x1="0" x2="0" y1="-330" y2="330" stroke-dasharray="7 9"/></g></svg></div></div>
@@ -35,9 +46,9 @@
 <circle cx="950" cy="950" r="150"/><circle class="turn" cx="950" cy="950" r="260" stroke-dasharray="7 9"/>
 <circle cx="950" cy="950" r="390"/><circle class="turn back" cx="950" cy="950" r="540" stroke-dasharray="7 9"/>
 <circle cx="950" cy="950" r="710"/><circle class="turn" cx="950" cy="950" r="900" stroke-dasharray="7 9"/></g></svg>
-<div class="topbar"><nav><div lang="en"><a href="./" class="">This week</a><a href="archive.html" class="">Past weeks</a><a href="countries.html" class="">Countries</a><a href="news.html" class="">News</a><a href="study.html" class="">Bible study</a><a href="videos.html" class="">Videos</a><a href="articles.html" class="here">Articles</a><a href="corrections.html" class="">Corrections</a><a href="about.html" class="">About</a></div><div lang="af"><a href="./" class="">Hierdie week</a><a href="archive.html" class="">Vorige weke</a><a href="countries.html" class="">Lande</a><a href="news.html" class="">Nuus</a><a href="study.html" class="">Bybelstudie</a><a href="videos.html" class="">Video&#x27;s</a><a href="articles.html" class="here">Artikels</a><a href="corrections.html" class="">Regstellings</a><a href="about.html" class="">Oor ons</a></div></nav>
+<div class="topbar"><button class="menubtn" type="button" aria-expanded="false" aria-controls="sitenav"><svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg><span lang="en">Menu</span><span lang="af">Kieslys</span></button><nav id="sitenav"><div lang="en"><a href="./" class="">This week</a><a href="archive.html" class="">Past weeks</a><a href="countries.html" class="">Countries</a><a href="news.html" class="">News</a><a href="study.html" class="">Bible study</a><a href="videos.html" class="">Videos</a><a href="articles.html" class="here">Articles</a><a href="corrections.html" class="">Corrections</a><a href="about.html" class="">About</a></div><div lang="af"><a href="af/" class="">Hierdie week</a><a href="af/archive.html" class="">Vorige weke</a><a href="af/countries.html" class="">Lande</a><a href="af/news.html" class="">Nuus</a><a href="af/study.html" class="">Bybelstudie</a><a href="af/videos.html" class="">Video&#x27;s</a><a href="af/articles.html" class="here">Artikels</a><a href="af/corrections.html" class="">Regstellings</a><a href="af/about.html" class="">Oor ons</a></div></nav>
 <div class="switches"><button class="themeswitch" type="button" aria-pressed="false"><span class="vh" lang="en">Dark mode</span><span class="vh" lang="af">Donker modus</span><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button><div class="langswitch" role="group" aria-label="Language / Taal"><button data-lang="en"><span class="long">English</span><span class="short">EN</span></button><button data-lang="af"><span class="long">Afrikaans</span><span class="short">AF</span></button></div></div></div>
-<div class="wrap inner"><img class="logo" src="assets/img/logo-sepia.png" alt="Reaching Towards Chi-Rho stamp"><div><div lang="en"><p class="kicker">Philippians 3:13</p><p class="brand"><a href="./">Reaching Towards</a></p><div class="redrule"></div><p class="tagline">From the Word to the world</p></div><div lang="af"><p class="kicker">Filippense 3:14</p><p class="brand"><a href="./">Jaag Na</a></p><div class="redrule"></div><p class="tagline">Van die Woord na die wêreld</p></div></div></div>
+<div class="wrap inner"><img class="logo" src="assets/img/logo-sepia.png" alt="Reaching Towards Chi-Rho stamp"><div><div lang="en"><p class="kicker">Philippians 3:13</p><p class="brand"><a href="./">Reaching Towards</a></p><div class="redrule"></div><p class="tagline">From the Word to the world</p></div><div lang="af"><p class="kicker">Filippense 3:14</p><p class="brand"><a href="af/">Jaag Na</a></p><div class="redrule"></div><p class="tagline">Van die Woord na die wêreld</p></div></div></div>
 </header>
 <main class="wrap" id="main" tabindex="-1">
 <article class="prose article" data-article-lang="af"><header class="art-head"><p class="kicker">Die kerk het geskuif · 21 November 2026</p><h1 class="art-title">Terwyl julle gaan: ses maniere om aan sending deel te neem</h1><p class="art-summary">Jesus se hoofbevel is nie &#x27;gaan&#x27; nie, maar &#x27;maak dissipels&#x27;, terwyl jy gaan. Ses maniere om aan God se sending deel te neem, en die meeste kos niks.</p></header><div class="art-body"><p><em>Deel 6 van 6. Uit die video <a href="https://www.youtube.com/watch?v=yE5La7vodwU">Terwyl julle gaan</a>.</em></p>
@@ -85,11 +96,12 @@
 (function () {
   var b = document.body, saved = null;
   var h = document.documentElement, titles = {en: document.title, af: h.getAttribute("data-title-af") || document.title};
+  var pl = h.getAttribute("data-page-lang");  // set on pages that have their own address per language
   try { saved = localStorage.getItem("rt-lang"); } catch (e) {}
   var q = (location.search.match(/lang=(en|af)/) || [])[1];
   var nav = (navigator.language || "").toLowerCase().indexOf("af") === 0 ? "af" : "en";
   var art = document.querySelector("[data-article-lang]");
-  set(q || (art && art.getAttribute("data-article-lang")) || saved || nav);
+  if (!pl) set(q || (art && art.getAttribute("data-article-lang")) || saved || nav);
   function set(l) {
     if (h.hasAttribute("data-title-af")) document.title = titles[l];  // the Countries page sets its own titles
     b.className = b.className.replace(/lang-\w+/, "") + " lang-" + l;
@@ -97,8 +109,21 @@
     try { localStorage.setItem("rt-lang", l); } catch (e) {}
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-lang]"), function (btn) {
-    btn.addEventListener("click", function () { set(btn.getAttribute("data-lang")); });
+    btn.addEventListener("click", function () {
+      var l = btn.getAttribute("data-lang");
+      if (!pl) return set(l);
+      try { localStorage.setItem("rt-lang", l); } catch (e) {}
+      if (l !== pl) location.href = h.getAttribute("data-alt") + location.hash;  // the same page in the other language
+    });
   });
+  // Phone menu: the button opens and closes the list of pages
+  var mb = document.querySelector(".menubtn"), bar = document.querySelector(".topbar");
+  function menu(open) { bar.classList.toggle("open", open); mb.setAttribute("aria-expanded", open ? "true" : "false"); }
+  if (mb) {
+    mb.addEventListener("click", function () { menu(!bar.classList.contains("open")); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && bar.classList.contains("open")) { menu(false); mb.focus(); } });
+    bar.querySelector("nav").addEventListener("click", function (ev) { if (ev.target.closest("a")) menu(false); });
+  }
   // Dark mode switch
   var m = window.matchMedia && matchMedia("(prefers-color-scheme: dark)"), tb = document.querySelector(".themeswitch"),
       meta = document.querySelector('meta[name="theme-color"]');

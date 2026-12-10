@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://reachingtowards.org/</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://reachingtowards.org/archive.html</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://reachingtowards.org/countries.html</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://reachingtowards.org/news.html</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://reachingtowards.org/study.html</loc></url>
-<url><loc>https://reachingtowards.org/videos.html</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://reachingtowards.org/articles.html</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://reachingtowards.org/submit.html</loc></url>
-<url><loc>https://reachingtowards.org/corrections.html</loc><lastmod>2026-12-10</lastmod></url>
-<url><loc>https://reachingtowards.org/about.html</loc></url>
-<url><loc>https://reachingtowards.org/week-2026-12-07.html</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://reachingtowards.org/week-2026-12-05.html</loc><lastmod>2026-12-05</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://reachingtowards.org/</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/"/></url>
+<url><loc>https://reachingtowards.org/af/</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/"/></url>
+<url><loc>https://reachingtowards.org/archive.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/archive.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/archive.html"/></url>
+<url><loc>https://reachingtowards.org/af/archive.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/archive.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/archive.html"/></url>
+<url><loc>https://reachingtowards.org/countries.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/countries.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/countries.html"/></url>
+<url><loc>https://reachingtowards.org/af/countries.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/countries.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/countries.html"/></url>
+<url><loc>https://reachingtowards.org/news.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/news.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/news.html"/></url>
+<url><loc>https://reachingtowards.org/af/news.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/news.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/news.html"/></url>
+<url><loc>https://reachingtowards.org/study.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/study.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/study.html"/></url>
+<url><loc>https://reachingtowards.org/af/study.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/study.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/study.html"/></url>
+<url><loc>https://reachingtowards.org/videos.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/videos.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/videos.html"/></url>
+<url><loc>https://reachingtowards.org/af/videos.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/videos.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/videos.html"/></url>
+<url><loc>https://reachingtowards.org/articles.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/articles.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/articles.html"/></url>
+<url><loc>https://reachingtowards.org/af/articles.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/articles.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/articles.html"/></url>
+<url><loc>https://reachingtowards.org/submit.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/submit.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/submit.html"/></url>
+<url><loc>https://reachingtowards.org/af/submit.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/submit.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/submit.html"/></url>
+<url><loc>https://reachingtowards.org/corrections.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/corrections.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/corrections.html"/></url>
+<url><loc>https://reachingtowards.org/af/corrections.html</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/corrections.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/corrections.html"/></url>
+<url><loc>https://reachingtowards.org/about.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/about.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/about.html"/></url>
+<url><loc>https://reachingtowards.org/af/about.html</loc><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/about.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/about.html"/></url>
+<url><loc>https://reachingtowards.org/week-2026-12-07.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/week-2026-12-07.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/week-2026-12-07.html"/></url>
+<url><loc>https://reachingtowards.org/af/week-2026-12-07.html</loc><lastmod>2026-12-07</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/week-2026-12-07.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/week-2026-12-07.html"/></url>
+<url><loc>https://reachingtowards.org/week-2026-12-05.html</loc><lastmod>2026-12-05</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/week-2026-12-05.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/week-2026-12-05.html"/></url>
+<url><loc>https://reachingtowards.org/af/week-2026-12-05.html</loc><lastmod>2026-12-05</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://reachingtowards.org/week-2026-12-05.html"/><xhtml:link rel="alternate" hreflang="af" href="https://reachingtowards.org/af/week-2026-12-05.html"/></url>
 </urlset>

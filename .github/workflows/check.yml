@@ -1,0 +1,24 @@
+# Checks the live website after every change: missing pages, broken links or pictures, pages that slide
+# sideways on a phone, script errors. Free, no AI. A red cross on the repository's Actions tab means look.
+# The same check (tools/check_site.py) runs before every Monday publish.
+name: Check site
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Publish articles", "Update video list"]
+    types: [completed]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: check
+  cancel-in-progress: true
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright==1.49.1 && python3 -m playwright install --with-deps chromium
+      - run: python3 tools/check_site.py . --phone

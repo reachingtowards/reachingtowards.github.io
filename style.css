@@ -68,7 +68,7 @@ body.lang-en .langswitch [data-lang="en"], body.lang-af .langswitch [data-lang="
   border-radius: 4px; box-shadow: 0 14px 30px -18px rgba(22, 27, 40, .55);
 }
 .week .tag { font: 700 .8rem "Josefin", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--ochre); }
-.week h2 { margin: 10px 0 18px; font-weight: 700; font-size: clamp(1.75rem, 4.6vw, 2.65rem); line-height: 1.15; color: #f5ebd4; max-width: 22ch; }
+.week h2, .week h1 { margin: 10px 0 18px; font-weight: 700; font-size: clamp(1.75rem, 4.6vw, 2.65rem); line-height: 1.15; color: #f5ebd4; max-width: 22ch; }
 .week .why-label { font: 700 .74rem "Josefin", sans-serif; letter-spacing: .2em; color: var(--ochre); margin-bottom: 4px; }
 .week p { margin: 0; color: var(--cream-soft); font-size: 1.06rem; max-width: 60ch; }
 .week .watermark { position: absolute; right: 22px; bottom: 18px; width: 70px; opacity: .3; }
@@ -214,7 +214,7 @@ footer .credit { margin-top: 12px; font-size: .78rem; opacity: .7; max-width: 62
 @media print {
   .topbar, .share, .langswitch, footer img { display: none; }
   .week { background: none; color: var(--ink); box-shadow: none; border: 1px solid var(--sepia); }
-  .week h2, .week p { color: var(--ink); }
+  .week h2, .week h1, .week p { color: var(--ink); }
   .card, .verse { transform: none; box-shadow: none; border: 1px solid var(--rule); break-inside: avoid; }
   footer { background: none; color: var(--ink); }
   footer a { color: var(--ink); }
@@ -466,7 +466,7 @@ body.study-new .study-tabs, body.study-new .study-app { display: none; }
 .study-about .gains { margin: 6px 0 4px; padding-left: 22px; }
 .study-about .gains li { margin-bottom: 8px; }
 .study-about .gains li::marker { color: var(--red); }
-.study-intro h2 { max-width: 24ch; }
+.study-intro h2, .study-intro h1 { max-width: 24ch; }
 .study-about .ah2 { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--rule); }
 .storymap { list-style: none; margin: 18px 0 0; padding: 0 0 0 18px; border-left: 2px solid var(--sepia); }
 .storymap > li { position: relative; margin: 0 0 10px; }
@@ -686,3 +686,31 @@ body:not(.study-started) .study-tabs { display: none; }
 .newslist .ndate a { white-space: normal; }
 .newslist li[hidden], .newslist .nmonth[hidden] { display: none !important; }
 .welcome .way .door-t { letter-spacing: .12em; }
+
+/* ---------- Phone fixes and the phone menu (10 Dec 2026) ---------- */
+/* Long month cards on the News page stay straight: tilted, a tall card pokes out past a phone's edge. */
+.newslist .nmonth { transform: none; }
+.newslist .news li { overflow-wrap: anywhere; }
+/* The menu button only shows on phones, and only when scripts run (otherwise the links show as before). */
+.menubtn { display: none; }
+@media (max-width: 640px) {
+  .btn { white-space: normal; max-width: 100%; text-align: center; }
+  .js .topbar { align-items: center; padding-bottom: 4px; }
+  .js .topbar nav { max-width: none; }
+  .js .menubtn { all: unset; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; padding: 8px 12px 6px;
+    border: 1.5px solid var(--sepia); border-radius: 3px; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .16em;
+    text-transform: uppercase; color: var(--sepia); }
+  .js .menubtn svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2; fill: none; margin-top: -2px; }
+  .js .menubtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+  .js .menubtn .x { display: none; }
+  .js .topbar.open .menubtn .x { display: block; }
+  .js .topbar.open .menubtn .bars { display: none; }
+  .js .topbar nav { display: none; }
+  .js .topbar.open { flex-wrap: wrap; }
+  .js .topbar.open nav { display: block; order: 3; flex: 0 0 100%; margin: 12px 0 4px; position: relative; z-index: 3;
+    background: var(--paper-card); border: 1px solid var(--rule); border-radius: 4px; padding: 4px 18px;
+    box-shadow: 0 14px 28px -18px rgba(22, 27, 40, .5); }
+  .js .topbar.open nav > div { flex-direction: column; gap: 0; }
+  .js .topbar.open nav a { display: block; padding: 14px 2px 12px; font-size: .8rem; letter-spacing: .16em; border-bottom: 1px solid var(--rule); }
+  .js .topbar.open nav a:last-child { border-bottom: 0; }
+}
