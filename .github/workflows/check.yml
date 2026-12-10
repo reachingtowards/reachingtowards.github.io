@@ -20,5 +20,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: pip install playwright==1.49.1 && python3 -m playwright install --with-deps chromium
-      - run: python3 tools/check_site.py . --phone
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python tools/check_site.py . --phone
