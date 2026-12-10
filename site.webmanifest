@@ -1,7 +1,7 @@
 {
   "name": "Reaching Towards · Jaag Na",
   "short_name": "Reaching Towards",
-  "description": "Learn the Bible's story, see what God is doing around the world, and join in.",
+  "description": "From the Word to the world. Learn the Bible's story, see what God is doing around the world, and join in.",
   "icons": [{"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"}],
   "start_url": "/",
   "display": "browser",
