@@ -346,6 +346,8 @@ a:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 .door-t { margin: 0 0 4px; font: 700 .72rem "Josefin", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--red); }
 .way h3 { margin: 0 0 8px; font-size: 1.3rem; line-height: 1.2; }
 .door-x { margin: 0 0 12px; font-size: .95rem; line-height: 1.5; }
+.way-prog { margin: auto 0 4px; font-size: .88rem; font-style: italic; color: var(--sepia); }
+.way-prog + .way-links { margin-top: 0; }
 .way-links { margin: auto 0 0; display: flex; flex-direction: column; gap: 2px; }
 .way-links a { display: inline-block; padding: 4px 0; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase;
   text-decoration: none; color: var(--sepia); }
@@ -516,6 +518,24 @@ body:not(.study-started) .study-tabs { display: none; }
 .newbox { margin: 0 0 28px; padding: 16px 20px; background: var(--paper); border-left: 4px solid var(--red); }
 .newbox .kicker { margin: 0 0 4px; }
 .newbox p { margin: 0 0 8px; }
+/* Dec 2026: a start button at the top, jump links on the help page, a grouped word list with a search, the leaders' box */
+.study-go [hidden], .study-help [hidden] { display: none !important; }
+.study-intro .btn.ghost { background: transparent; color: var(--ochre) !important; box-shadow: inset 0 0 0 1.5px var(--ochre); }
+.study-intro .btn.ghost:hover { background: var(--ochre); color: var(--navy) !important; }
+.hjump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 22px; }
+.hjump a { font: 700 .72rem "Josefin", sans-serif; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: var(--sepia); padding: 7px 11px 5px; box-shadow: inset 0 0 0 1.5px var(--rule); }
+.hjump a:hover { color: var(--red); box-shadow: inset 0 0 0 1.5px var(--red); }
+.study-help [data-at] { scroll-margin-top: 14px; }
+.wfind input { font: 1rem/1.4 "Lora", Georgia, serif !important; letter-spacing: 0; text-transform: none; }
+.wfind input { display: block; width: 100%; max-width: 420px; margin-top: 4px; padding: 9px 11px; border: 1.5px solid var(--rule); background: var(--paper-card); color: var(--ink); }
+.wfind label { font: 700 .74rem "Josefin", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--sepia); }
+.wgroup h4 { margin: 22px 0 2px; font: 700 .76rem "Josefin", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--red); }
+.wgroup:first-child { padding: 4px 14px 2px; background: var(--paper); border-left: 4px solid var(--ochre); }
+.wgroup:first-child h4 { margin-top: 10px; }
+.wnone { font-style: italic; color: var(--sepia); }
+.leadbox { border-left-color: var(--ochre); }
+.study-help .leadbox { margin-top: 34px; }
+.study-help .leadbox .ah0 { margin: 0 0 6px; font-size: 1.3rem; }
 .storymap .ename small { display: block; font: 400 .9rem/1.4 "Lora", Georgia, serif; color: var(--sepia); margin-top: 2px; }
 .storymap .mvs-s { margin: 2px 0 4px; font-size: .95rem; font-style: italic; color: var(--sepia); }
 .storymap .mvs ol li { margin-bottom: 6px; }
