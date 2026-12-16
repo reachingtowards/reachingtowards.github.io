@@ -874,3 +874,28 @@ a.vlink:hover { color: var(--red); }
 .sparts { padding-left: 22px; }
 .sparts li { margin: 8px 0; }
 @media print { .slost { display: none; } }
+
+/* ---------- "Type where you want to go" (16 Dec 2026) and region lists on Countries ---------- */
+.jumpbtn { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; width: 32px; height: 30px;
+  border: 1.5px solid var(--sepia); border-radius: 3px; color: var(--sepia); }
+.jumpbtn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.jumpbtn:hover, .jumpbtn[aria-expanded="true"] { color: var(--red); border-color: var(--red); }
+.jumpbtn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.jumpbox { position: relative; z-index: 5; padding: 10px 0 14px; }
+.jumpbox input { width: 100%; box-sizing: border-box; padding: 12px 14px; font: 1.05rem "Lora", serif; color: var(--ink);
+  background: var(--paper-card); border: 1.5px solid var(--sepia); border-radius: 3px; }
+.jumpbox input:focus { outline: 2px solid var(--red); outline-offset: 1px; }
+.jumpres { list-style: none; margin: 6px 0 0; padding: 0; background: var(--paper-card); box-shadow: 0 12px 24px -14px var(--shade); }
+.jumpres a { display: flex; justify-content: space-between; gap: 12px; padding: 10px 14px; color: var(--ink); text-decoration: none; border-top: 1px solid var(--rule); }
+.jumpres li:first-child a { border-top: 0; }
+.jumpres a:hover, .jumpres a:focus, .jumpres a.first { background: color-mix(in srgb, var(--ochre) 14%, transparent); }
+.jumpres small { flex: none; font: 700 .68rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--sepia); }
+.jumpres .none { padding: 10px 14px; font-style: italic; color: var(--sepia); }
+@media (max-width: 640px) { .jumpbtn { width: 34px; height: 34px; } }
+@media print { .jumpbtn, .jumpbox { display: none !important; } }
+.regionlist .rlinks { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; }
+.regionlist .rlinks a { font-weight: 600; }
+.kicker.place a { color: inherit; }
+.regionrow { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 14px; font: 700 .72rem "Josefin", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.regionrow a { color: var(--sepia); }
+.regionrow a:hover { color: var(--red); }
