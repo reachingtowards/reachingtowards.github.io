@@ -830,3 +830,35 @@ body.study-new .study-intro + .savebox, body:not(.study-started) .study-intro + 
 .wsrc .section-note { margin-top: 10px; font-size: .85rem; }
 @media (max-width: 720px) { .wstats { grid-template-columns: 1fr 1fr; } .wstats b { font-size: 1.4rem; } .wfig { padding: 10px 8px 6px; } }
 @media print { .wjoin .wpick { display: none; } .wmore { break-inside: avoid; } .wmore[open] p, .wmore p { display: block; } }
+
+/* ---------- The three steps on every page (16 Dec 2026): marker at the top, "Where next" at the bottom ---------- */
+.stepmark { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 18px 0 0; text-decoration: none; color: var(--sepia);
+  font: 700 .72rem "Josefin", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.stepmark span { display: inline-flex; align-items: center; gap: 6px; opacity: .7; }
+.stepmark b { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border: 1.5px solid currentColor; border-radius: 50%; font-size: .9em; }
+.stepmark .on { color: var(--red); opacity: 1; }
+.stepmark .on b { background: var(--red); border-color: var(--red); color: var(--paper-card); }
+.stepmark:hover span { opacity: 1; }
+.wherenext { margin: 40px 0 10px; padding: 20px 0 0; border-top: 1.5px dashed var(--sepia); }
+.wherenext h2 { margin: 0 0 12px; font-size: 1.2rem; }
+.wherenext p { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+/* Home page: this week's prayer as one card beside the newest video */
+.now { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; margin-top: 18px; align-items: stretch; }
+.now .newvid { margin-top: 0; flex-direction: column; align-items: flex-start; }
+.now .newvid img { width: 100%; }
+.thisweek { display: flex; gap: 16px; padding: 14px; background: var(--navy); color: var(--cream); text-decoration: none; border-radius: 2px;
+  box-shadow: 0 12px 24px -16px var(--shade); }
+.thisweek img { width: 110px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; flex: none; }
+.thisweek > span { display: flex; flex-direction: column; gap: 6px; }
+.thisweek .kicker { color: var(--ochre); margin: 0; }
+.thisweek strong { font: 700 1.2rem/1.25 "Lora", serif; color: #f5ebd4; }
+.tw-why { font-size: .92rem; line-height: 1.45; color: var(--cream-soft); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tw-go { margin-top: auto; font: 700 .74rem "Josefin", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--ochre); }
+.thisweek:hover strong { text-decoration: underline; }
+@media (max-width: 720px) {
+  .now { grid-template-columns: minmax(0, 1fr); }
+  .now .newvid { flex-direction: row; align-items: center; }
+  .now .newvid img { width: 112px; }
+  .thisweek img { width: 84px; }
+}
+@media print { .stepmark, .wherenext { display: none; } }

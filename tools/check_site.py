@@ -25,7 +25,7 @@ from urllib.parse import unquote, urlsplit
 
 MAIN = ["index.html", "archive.html", "countries.html", "news.html", "study.html", "videos.html",
         "articles.html", "submit.html", "corrections.html", "about.html", "how-we-work.html",
-        "10-40-window.html"]
+        "10-40-window.html", "prayer.html"]
 SKIP = {"article-template.html"}  # the layout the articles are poured into, not a page
 SCRIPT = re.compile(r"<script\b.*?</script>", re.S)
 LINK = re.compile(r"""\s(?:href|src)=["']([^"']+)["']""")
@@ -96,10 +96,12 @@ def check(root, problems):
         problems.append("No prayer weeks (week-YYYY-MM-DD.html) found")
     else:
         newest = weeks[-1]
-        for pre in ("", "af/"):
-            idx = root / pre / "index.html"
-            if idx.exists() and f"stamp-{newest}-" not in idx.read_text(encoding="utf-8"):
-                problems.append(f"{pre}index.html doesn't show the newest week ({newest})")
+        for pre in ("", "af/"):  # this week's prayer has its own page since 16 Dec 2026; the home page shows its card
+            pr, idx = root / pre / "prayer.html", root / pre / "index.html"
+            if pr.exists() and f"stamp-{newest}-" not in pr.read_text(encoding="utf-8"):
+                problems.append(f"{pre}prayer.html doesn't show the newest week ({newest})")
+            if idx.exists() and f"cards/{newest}-" not in idx.read_text(encoding="utf-8"):
+                problems.append(f"{pre}index.html doesn't show the newest week's card ({newest})")
 
 
 def phone(root, problems):
