@@ -862,3 +862,15 @@ body.study-new .study-intro + .savebox, body:not(.study-started) .study-intro + 
   .thisweek img { width: 84px; }
 }
 @media print { .stepmark, .wherenext { display: none; } }
+
+/* ---------- Bible study: verse links, "Feeling lost?" and one session step by step (16 Dec 2026) ---------- */
+a.vlink { color: inherit; text-decoration: underline dotted; text-underline-offset: 3px; }
+a.vlink:hover { color: var(--red); }
+.slost { margin: 14px 0; padding: 12px 16px; border: 1.5px dashed var(--sepia); border-radius: 3px; background: var(--paper-card); }
+.slost summary { cursor: pointer; font-weight: 700; }
+.slost summary span { font-weight: 400; font-style: italic; color: var(--sepia); font-size: .92rem; }
+.slost ol { margin: 8px 0; padding-left: 22px; }
+.slost li { margin: 6px 0; }
+.sparts { padding-left: 22px; }
+.sparts li { margin: 8px 0; }
+@media print { .slost { display: none; } }
