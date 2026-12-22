@@ -25,7 +25,8 @@ from urllib.parse import unquote, urlsplit
 
 MAIN = ["index.html", "archive.html", "countries.html", "news.html", "study.html", "videos.html",
         "articles.html", "submit.html", "corrections.html", "about.html", "how-we-work.html",
-        "10-40-window.html", "prayer.html", "bible-study-for-beginners.html", "pray-for-nigeria.html"]
+        "10-40-window.html", "prayer.html", "bible-study-for-beginners.html", "pray-for-nigeria.html",
+        "trends.html"]
 SKIP = {"article-template.html"}  # the layout the articles are poured into, not a page
 SCRIPT = re.compile(r"<script\b.*?</script>", re.S)
 LINK = re.compile(r"""\s(?:href|src)=["']([^"']+)["']""")

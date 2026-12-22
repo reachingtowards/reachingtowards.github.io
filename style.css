@@ -919,3 +919,17 @@ a.vlink:hover { color: var(--red); }
 .allpages summary { cursor: pointer; font-weight: 700; }
 .allpages .rlinks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 8px; font-size: .92rem; }
 @media (max-width: 520px) { .prbars li { grid-template-columns: 7em minmax(0, 1fr) 3.6em; } .prfacts { grid-template-columns: minmax(0, 1fr); } .prfacts dd { margin-bottom: 6px; } }
+
+/* The monthly trends page (tools/trends_page.py) */
+.trshort { margin: 14px 0 4px; }
+.trlist { margin: 0; padding: 0 56px 0 20px; }
+.trlist li { margin: 4px 0; }
+.trstep > h3 { margin: 26px 0 10px; }
+.trend { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 6px 22px; margin: 0 0 16px; }
+.trend .trfig { margin: 0; font: 700 1.6rem/1.15 "Lora", serif; color: var(--red); }
+.trend h4 { margin: 0 0 8px; font: 700 1.15rem/1.3 "Lora", serif; }
+.trend p { margin: 0 0 10px; }
+.trsure { border-left: 3px solid var(--ochre); padding-left: 12px; }
+.trsrc { font-size: .88rem; }
+.trold summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
+@media (max-width: 640px) { .trend { grid-template-columns: 1fr; } }

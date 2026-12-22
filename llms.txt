@@ -16,6 +16,7 @@
 - [Pray for a country](https://reachingtowards.org/countries.html): facts, faith figures, prayer points and news for 201 countries; each also has its own page, e.g. https://reachingtowards.org/pray-for-nigeria.html
 - [The 10/40 window](https://reachingtowards.org/10-40-window.html): what the 10/40 window is and where the least-reached peoples live
 - [News](https://reachingtowards.org/news.html): short, checked news from the world church, each line with its source
+- [Trends](https://reachingtowards.org/trends.html): new research on Bible reading, the world church and AI each month, with who measured it and how sure it is
 - [Past weeks](https://reachingtowards.org/archive.html): every past prayer week
 
 ## About
