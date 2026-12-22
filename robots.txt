@@ -25,10 +25,6 @@ User-agent: Applebot-Extended
 Disallow: /study
 Disallow: /af/study
 
-User-agent: PerplexityBot
-Disallow: /study
-Disallow: /af/study
-
 User-agent: Bytespider
 Disallow: /study
 Disallow: /af/study

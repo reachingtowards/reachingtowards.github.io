@@ -899,3 +899,23 @@ a.vlink:hover { color: var(--red); }
 .regionrow { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 14px; font: 700 .72rem "Josefin", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .regionrow a { color: var(--sepia); }
 .regionrow a:hover { color: var(--red); }
+
+/* ---------- One page per country (pray-for-*.html, 22 Dec 2026) ---------- */
+.prfigs { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 14px 0; }
+.prfigs span { display: flex; flex-direction: column; font-size: .85rem; color: var(--cream-soft); }
+.prfigs b { font: 700 1.35rem/1.2 "Lora", serif; color: #f5ebd4; }
+.prsec h3 { margin: 0 0 10px; }
+.prsec ol, .prsec ul { margin: 0; padding-left: 20px; }
+.prsec li { margin: 6px 0; }
+.prbars { list-style: none; padding: 0 !important; }
+.prbars li { display: grid; grid-template-columns: 9em minmax(0, 1fr) 4em; align-items: center; gap: 10px; }
+.prbars i { display: block; height: 10px; background: var(--ochre); border-radius: 2px; min-width: 2px; }
+.prbars b { text-align: right; font-weight: 600; }
+.prdate { font: 400 .85rem "Special Elite", monospace; color: var(--sepia); }
+.prfacts { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 4px 12px; margin: 0 0 10px; }
+.prfacts dt { color: var(--sepia); }
+.prfacts dd { margin: 0; }
+.allpages { margin: 18px 0; }
+.allpages summary { cursor: pointer; font-weight: 700; }
+.allpages .rlinks { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 8px; font-size: .92rem; }
+@media (max-width: 520px) { .prbars li { grid-template-columns: 7em minmax(0, 1fr) 3.6em; } .prfacts { grid-template-columns: minmax(0, 1fr); } .prfacts dd { margin-bottom: 6px; } }
