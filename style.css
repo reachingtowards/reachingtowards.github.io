@@ -933,3 +933,35 @@ a.vlink:hover { color: var(--red); }
 .trsrc { font-size: .88rem; }
 .trold summary { cursor: pointer; font-weight: 700; padding: 10px 0; }
 @media (max-width: 640px) { .trend { grid-template-columns: 1fr; } }
+
+/* The quiz (tools/quiz_page.py) */
+.quiz-intro[hidden], .quiz[hidden], .qabout[hidden] { display: none; }
+.qkinds { margin: 16px 0 0; padding-left: 22px; color: var(--cream-soft); }
+.qkinds li { margin: 4px 0; }
+.qkinds strong { color: #f5ebd4; }
+.quiz { margin: 28px 0 40px; scroll-margin-top: 12px; }
+.qboard { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; margin: 0 0 22px; padding: 12px 20px; background: var(--navy); color: #f5ebd4; border-radius: 3px; }
+.qscore { font: 700 1.5rem/1 "Lora", serif; color: var(--ochre); }
+.qdots { margin-left: auto; display: flex; gap: 8px; }
+.qdots i { width: 14px; height: 14px; border-radius: 50%; border: 2px solid rgba(245, 235, 212, .5); }
+.qdots .cur { border-color: var(--ochre); }
+.qdots .ok { background: #6f9a5b; border-color: #6f9a5b; }
+.qdots .no { background: #c4553f; border-color: #c4553f; }
+.qcard, .qcard:nth-child(even) { transform: none; }
+.qcard .qq, .qend h3 { margin: 6px 0 14px; font: 700 1.35rem/1.35 "Lora", serif; outline: none; }
+.qcard blockquote { margin: 0 0 16px; padding-left: 14px; border-left: 3px solid var(--ochre); }
+.qopts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.qopt { padding: 13px 16px; min-height: 52px; text-align: left; font: 400 1.05rem/1.35 "Lora", serif; color: inherit;
+  background: transparent; border: 1.5px solid var(--sepia); border-radius: 3px; cursor: pointer; }
+.qopt:not(:disabled):hover { border-color: var(--red); }
+.qopt:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.qopt:disabled { cursor: default; opacity: .65; }
+.qopt.ok { opacity: 1; background: #4f7a3d; border-color: #4f7a3d; color: #fff; }
+.qopt.no { opacity: 1; background: #a63c29; border-color: #a63c29; color: #fff; }
+.qverdict { margin: 18px 0 6px; font-weight: 700; }
+.qnote { margin: 0 0 16px; }
+.qbig { margin: 0; font: 700 2.4rem/1.1 "Lora", serif; color: var(--red); }
+.qend p { margin: 0 0 12px; }
+.qend .qmore { margin: 18px 0 0; }
+.quiz .btn, .quiz-intro .btn { border: 0; cursor: pointer; }
+@media (max-width: 640px) { .qopts { grid-template-columns: 1fr; } }
