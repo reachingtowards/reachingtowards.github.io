@@ -1009,3 +1009,21 @@ a.vlink:hover { color: var(--red); }
   .globepage { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "view" "side" "foot"; grid-template-rows: none; }
   .gview canvas { height: min(92vw, 46vh); }
 }
+
+/* First-time visitor walk-through (22 Dec 2026) */
+.study-go { display: flex; flex-wrap: wrap; gap: 12px; }
+.nmore { text-align: center; } .nmore[hidden] { display: none; } .nmore .btn { border: 0; cursor: pointer; } .news li:focus { outline: none; }
+@media (min-width: 641px) {  /* a smaller banner on every page but the home page, so the page itself starts higher */
+  .inner-page .masthead .inner { padding: 20px 22px 18px; gap: 20px; }
+  .inner-page .masthead .logo { width: 78px; height: 78px; }
+  .inner-page .masthead .brand { font-size: 2.2rem; margin: 2px 0 0; }
+  .inner-page .masthead .redrule, .inner-page .masthead .tagline { display: none; }
+}
+@media (max-width: 640px) {
+  .stepmark { flex-wrap: nowrap; justify-content: space-between; gap: 6px; font-size: clamp(.53rem, 2.55vw, .68rem); letter-spacing: .03em; white-space: nowrap; }
+  .stepmark span { gap: 4px; }
+  .masthead .inner { flex-direction: row; align-items: center; gap: 16px; padding: 18px 16px 20px; }
+  .masthead .logo { width: 76px; height: 76px; }
+  .masthead .brand { font-size: clamp(1.5rem, 7vw, 1.9rem); } .masthead .tagline { font-size: .66rem; letter-spacing: .1em; }
+  .vgrid .vcard:nth-child(n+7) { display: none; }  /* six videos a channel on a phone; the button leads to the rest */
+}
