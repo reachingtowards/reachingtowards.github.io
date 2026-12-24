@@ -1097,3 +1097,8 @@ a.vlink:hover { color: var(--red); }
 /* For churches (24 Dec 2026) */
 .churchways { margin-top: 30px; }
 @media (min-width: 900px) { .churchways { grid-template-columns: repeat(6, 1fr); } .churchways .way { grid-column: span 2; } .churchways .way:nth-child(n+4) { grid-column: span 3; } }
+
+/* What we believe (24 Dec 2026) */
+.creed { margin: 6px 0 30px; padding-left: 2.1em; font-size: 1.18rem; line-height: 1.6; }
+.creed li { padding: 6px 0 6px 6px; border-bottom: 1px solid var(--rule); }
+.creed li::marker { font: 400 .9rem "Special Elite", "Courier New", monospace; color: var(--red); }
