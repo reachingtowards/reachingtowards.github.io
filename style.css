@@ -1073,3 +1073,27 @@ a.vlink:hover { color: var(--red); }
   .masthead .brand { font-size: clamp(1.5rem, 7vw, 1.9rem); } .masthead .tagline { font-size: .66rem; letter-spacing: .1em; }
   .vgrid .vcard:nth-child(n+7) { display: none; }  /* six videos a channel on a phone; the button leads to the rest */
 }
+
+/* Articles by series, with pictures (24 Dec 2026) */
+.aseries { margin-top: 38px; }
+.agrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 22px; margin-top: 14px; }
+.acard { display: block; background: var(--paper-card); color: var(--ink); text-decoration: none; padding: 10px 10px 14px; box-shadow: 0 6px 18px rgba(60, 45, 25, .12); transition: transform .15s; }
+.acard:hover { transform: translateY(-2px); color: var(--ink); }
+.acard:hover h4 { color: var(--red); }
+.acard img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--navy); }
+.acard .kicker { margin: 12px 4px 4px; }
+.acard h4 { margin: 0 4px 6px; font-size: 1.1rem; line-height: 1.3; }
+.acard-x { margin: 0 4px; font-size: .95rem; line-height: 1.5; color: var(--sepia); }
+.aother { margin-top: 44px; padding-top: 18px; border-top: 1px dashed var(--sepia); }
+.aother > summary { cursor: pointer; font-weight: 700; font-size: 1.15rem; padding: 6px 0; }
+[data-theme="dark"] .acard { box-shadow: 0 6px 18px rgba(0, 0, 0, .35); }
+@media (prefers-reduced-motion: reduce) { .acard { transition: none; } .acard:hover { transform: none; } }
+@media (max-width: 620px) {  /* on a phone: small picture beside the title */
+  .agrid { grid-template-columns: 1fr; gap: 14px; }
+  .acard { display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: start; padding: 10px; }
+  .acard .kicker { margin: 0 0 4px; } .acard h4 { margin: 0; font-size: 1.02rem; } .acard-x { display: none; }
+}
+
+/* For churches (24 Dec 2026) */
+.churchways { margin-top: 30px; }
+@media (min-width: 900px) { .churchways { grid-template-columns: repeat(6, 1fr); } .churchways .way { grid-column: span 2; } .churchways .way:nth-child(n+4) { grid-column: span 3; } }

@@ -40,6 +40,12 @@ def absolute(path):
     return path if path.startswith("http") else "https://reachingtowards.org/" + path.lstrip("/")
 
 
+def video_thumb(body):
+    """The picture of the first YouTube video an article links to, if the Videos page has it (videos/thumbs/)."""
+    m = re.search(r"(?:youtube\.com/watch\?v=|youtu\.be/)([\w-]{11})", body)
+    return f"videos/thumbs/{m.group(1)}.jpg" if m and (ROOT / f"videos/thumbs/{m.group(1)}.jpg").exists() else ""
+
+
 def main():
     template = (ROOT / "article-template.html").read_text(encoding="utf-8")
     index, keep = [], set()
@@ -87,7 +93,7 @@ def main():
         keep.add(out.name)
         index.append({"slug": md.stem, "title": meta["title"], "date": date, "language": lang,
                       "summary": meta.get("summary") or "", "image": meta.get("image") or "",
-                      "project": meta.get("project") or "", "author": meta.get("author") or ""})
+                      "project": meta.get("project") or "", "thumb": video_thumb(body), "author": meta.get("author") or ""})
     for old in ART.glob("*.html"):
         if old.name not in keep:
             old.unlink()
