@@ -684,7 +684,31 @@ body:not(.study-started) .study-tabs { display: none; }
 .follow .follow-links { display: flex; flex-wrap: wrap; gap: 8px; }
 
 /* News page (news.html): month cards of short news lines, and the small pop culture part */
-.newslist .nmonth .news li { margin-bottom: 14px !important; }
+.newslist .nmonth .news > li { margin: 0 !important; padding: 18px 0; border-top: 1px solid var(--rule); scroll-margin-top: 16px; }
+.newslist .nmonth .news > li:not([hidden]) { border-top: 0; }
+.newslist .nmonth .news > li:not([hidden]) ~ li:not([hidden]) { border-top: 1px solid var(--rule); }
+.newslist .news h3 { margin: 4px 0 6px; font-size: 1.22rem; line-height: 1.3; }
+.newslist .news p { margin: 0 0 6px; }
+.newslist .news details { margin: 0 0 6px; }
+.newslist .news summary { cursor: pointer; color: var(--sepia); font-size: .92rem; font-weight: 600; padding: 4px 0; }
+.newslist .news summary:hover { color: var(--red); }
+.newslist .news .nsrc { margin: 0; font-size: .9rem; color: var(--sepia); }
+.newslist .news .nsrc a { white-space: normal; }
+/* The newest good news on top, and the topic buttons (24 Dec 2026) */
+section.card.ngood { transform: none; margin: 26px 0 30px; border-left: 4px solid var(--ochre); }
+.ngood ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 28px; }
+.ngood li { margin: 0; line-height: 1.35; }
+.ngood li a { font-weight: 600; color: var(--ink); text-decoration-color: var(--ochre); }
+.ngood li a:hover { color: var(--red); }
+.ngood .ndate { display: block; margin-top: 3px; font: 400 .82rem "Special Elite", "Courier New", monospace; color: var(--sepia); }
+.ngood-all { margin: 14px 0 0; font-size: .92rem; }
+.nchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 -14px; } .nchips[hidden] { display: none; }
+.nchips button { font: 600 .88rem "Lora", Georgia, serif; color: var(--sepia); background: transparent; border: 1.5px solid var(--sepia); border-radius: 3px; padding: 7px 12px; cursor: pointer; }
+.nchips button:hover { color: var(--red); border-color: var(--red); }
+.nchips button[aria-pressed="true"] { background: var(--sepia); color: var(--paper-card); border-color: var(--sepia); }
+.nchips button:focus-visible, .newslist summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 640px) { .ngood ul { grid-template-columns: 1fr; gap: 12px; } .nchips button { padding: 9px 12px; } }
+@media print { .nchips, .nsearch { display: none; } }
 .newslist .ndate a { white-space: normal; }
 .newslist li[hidden], .newslist .nmonth[hidden] { display: none !important; }
 .welcome .way .door-t { letter-spacing: .12em; }
