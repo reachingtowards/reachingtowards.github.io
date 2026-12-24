@@ -7,7 +7,7 @@ project: "Kersfees: een verhaal"
 draft: false
 ---
 
-*Deel 1 van 3. Uit die video [Wat die Bybel oor Kersfees sê](https://www.youtube.com/watch?v=EWkBRLT4aWg).*
+*Deel 1 van 4. Uit die video [Wat die Bybel oor Kersfees sê](https://www.youtube.com/watch?v=EWkBRLT4aWg).*
 
 Elke Desember vier miljoene mense Kersfees. Kersbome, geskenke, familie om die tafel, elke jaar dieselfde liedjies. En eerlik waar, baie daarvan is goed. Tyd saam met die familie is goed. Vrygewigheid is goed.
 

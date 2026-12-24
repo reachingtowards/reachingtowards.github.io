@@ -7,7 +7,7 @@ project: "Kersfees: een verhaal"
 draft: false
 ---
 
-*Deel 3 van 3. Uit die video [Hoekom moes Jesus sterf?](https://www.youtube.com/watch?v=m_rzgTKqwa8)*
+*Deel 3 van 4. Uit die video [Hoekom moes Jesus sterf?](https://www.youtube.com/watch?v=m_rzgTKqwa8)*
 
 Kersfees is die vrolike deel van die Christelike verhaal: Kersliedere, kerse, 'n baba. Paasfees is die swaar deel: 'n kruis, 'n sterwe. Die meeste van ons hou hulle in aparte bokse, maande uitmekaar.
 
@@ -77,6 +77,6 @@ En die verhaal eindig nie by die kruis nie. As dit daar geëindig het, hoekom pr
 
 ---
 
-**Kyk:** [Hoekom moes Jesus sterf?](https://www.youtube.com/watch?v=m_rzgTKqwa8) **Begin voor:** [Wat die Bybel oor Kersfees sê](https://reachingtowards.org/articles/wat-die-bybel-oor-kersfees-se.html). **Leer die verhaal:** [Bybelstudie](https://reachingtowards.org/af/study.html).
+**Kyk:** [Hoekom moes Jesus sterf?](https://www.youtube.com/watch?v=m_rzgTKqwa8) **Lees volgende:** [Het Jesus regtig opgestaan?](https://reachingtowards.org/articles/het-jesus-regtig-opgestaan.html) **Leer die verhaal:** [Bybelstudie](https://reachingtowards.org/af/study.html).
 
 *Skrifaanhalings kom uit die Bybel, 1933/53-vertaling, © Bybelgenootskap van Suid-Afrika.*

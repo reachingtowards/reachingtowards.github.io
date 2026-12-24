@@ -7,7 +7,7 @@ project: "Kersfees: een verhaal"
 draft: false
 ---
 
-*Deel 2 van 3. Uit die video [Kersfees is nie 'n oproep om harder te probeer nie](https://www.youtube.com/watch?v=cghujQhJ8yw).*
+*Deel 2 van 4. Uit die video [Kersfees is nie 'n oproep om harder te probeer nie](https://www.youtube.com/watch?v=cghujQhJ8yw).*
 
 As ons hoegenaamd aan God dink, sien die meeste van ons Hom ver weg. En as ons Hom wil bereik, dan werk ons. Wees 'n goeie mens. Bid 'n bietjie. Probeer harder.
 
