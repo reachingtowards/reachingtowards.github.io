@@ -1,5 +1,15 @@
 [
  {
+  "slug": "hoekom-moes-jesus-sterf",
+  "title": "Hoekom moes Jesus sterf?",
+  "date": "2026-12-17",
+  "language": "af",
+  "summary": "Kersfees en Paasfees voel soos twee verhale. Dis een verhaal. Die baba in die krip is gebore om te sterf, en Hy het dit self gekies.",
+  "image": "",
+  "project": "Kersfees: een verhaal",
+  "author": ""
+ },
+ {
   "slug": "the-dragon-nobody-puts-in-the-nativity-scene",
   "title": "The Dragon Nobody Puts in the Nativity Scene",
   "date": "2026-12-15",
@@ -30,6 +40,26 @@
   "author": ""
  },
  {
+  "slug": "kersfees-is-nie-n-oproep-om-harder-te-probeer-nie",
+  "title": "Kersfees is nie 'n oproep om harder te probeer nie",
+  "date": "2026-12-10",
+  "language": "af",
+  "summary": "Ons dink God is ver en ons moet werk om Hom te bereik. Kersfees sê die teenoorgestelde: God het ons kom soek.",
+  "image": "",
+  "project": "Kersfees: een verhaal",
+  "author": ""
+ },
+ {
+  "slug": "het-god-die-bybel-gedikteer",
+  "title": "Het God die Bybel woord vir woord gedikteer?",
+  "date": "2026-12-07",
+  "language": "af",
+  "summary": "As Moses en Paulus net tikmasjiene was, hoekom klink Amos soos 'n boer en Paulus soos 'n professor? Artikel 1.2 van die Evangeliese Belydenis.",
+  "image": "",
+  "project": "Wat ons glo",
+  "author": ""
+ },
+ {
   "slug": "jonah-wasnt-stupid-he-was-us",
   "title": "Jonah Wasn't Stupid. He Was Us.",
   "date": "2026-12-07",
@@ -50,6 +80,26 @@
   "author": ""
  },
  {
+  "slug": "wat-die-bybel-oor-kersfees-se",
+  "title": "Wat die Bybel oor Kersfees sê",
+  "date": "2026-12-02",
+  "language": "af",
+  "summary": "'n Soet babatjie in 'n krip is maklik om te vier. God in die krip is baie moeiliker om te ignoreer. Wat beweer Christene regtig oor Kersfees?",
+  "image": "",
+  "project": "Kersfees: een verhaal",
+  "author": ""
+ },
+ {
+  "slug": "die-laaste-keer-wat-god-self-praat",
+  "title": "Die laaste keer wat God self praat in die Bybel",
+  "date": "2026-12-01",
+  "language": "af",
+  "summary": "Aan die einde van Openbaring praat God self vanaf die troon. Hy vertel nie hoe mooi die hemel is nie. Hy deel weer die evangelie, en Hy deel dit met die kerk.",
+  "image": "",
+  "project": "",
+  "author": ""
+ },
+ {
   "slug": "the-most-honest-thing-a-preacher-can-say",
   "title": "The Most Honest Thing a Preacher Can Say",
   "date": "2026-11-30",
@@ -57,6 +107,16 @@
   "summary": "A lighthouse is the one building we light up so that nobody will come to it. On the difference between a lighthouse and a magnet, and why I am asking you not to follow me.",
   "image": "",
   "project": "",
+  "author": ""
+ },
+ {
+  "slug": "wie-het-die-bybel-regtig-geskryf",
+  "title": "Wie het die Bybel regtig geskryf?",
+  "date": "2026-11-27",
+  "language": "af",
+  "summary": "As dit net mense s'n is, kan jy kies en keer. As dit God s'n is, is dit 'n heeltemal ander saak. Artikel 1.1 van die Evangeliese Belydenis, in gewone Afrikaans.",
+  "image": "",
+  "project": "Wat ons glo",
   "author": ""
  },
  {
@@ -185,6 +245,46 @@
   "date": "2026-11-10",
   "language": "en",
   "summary": "Victor Frankenstein gives life and runs from it in disgust. Genesis tells of a Creator who stays, and who took on flesh to bring us home. For anyone who has ever felt unwanted.",
+  "image": "",
+  "project": "",
+  "author": ""
+ },
+ {
+  "slug": "jesus-ons-fokus-kolossense-3",
+  "title": "Jesus, ons fokus: Kolossense 3:1–4",
+  "date": "2026-11-09",
+  "language": "af",
+  "summary": "Almal weet die regte antwoord: hou jou oë op Jesus. Maar wat is die eerlike antwoord? En is 'n mens wat op die hemel fokus nog van nut op aarde?",
+  "image": "",
+  "project": "",
+  "author": ""
+ },
+ {
+  "slug": "waardig-leef-filippense-1",
+  "title": "Wat beteken dit om waardig te leef? Filippense 1:27–30",
+  "date": "2026-11-05",
+  "language": "af",
+  "summary": "\"Gedra julle waardig die evangelie.\" Almal hoor dit, en almal sê dit. Maar wat beteken dit regtig, en hoekom noem Paulus lyding 'n geskenk?",
+  "image": "",
+  "project": "Filippense",
+  "author": ""
+ },
+ {
+  "slug": "hoekom-lewe-ons-nog-filippense-1",
+  "title": "Hoekom lewe ons nog? Filippense 1:22–26",
+  "date": "2026-11-03",
+  "language": "af",
+  "summary": "Paulus sit in die tronk en weeg lewe en dood teen mekaar op. Hy weet wat vir hom beter is, en kies dan die ander een. 'n Studie saam met Filippense.",
+  "image": "",
+  "project": "Filippense",
+  "author": ""
+ },
+ {
+  "slug": "geloof-in-aksie-josua-1",
+  "title": "Geloof in aksie: Josua 1",
+  "date": "2026-10-29",
+  "language": "af",
+  "summary": "\"Wees sterk en vol moed.\" Jy het hierdie preek al twintig keer gehoor. Die regte vraag is hoekom ons dit twintig keer nodig het.",
   "image": "",
   "project": "",
   "author": ""
