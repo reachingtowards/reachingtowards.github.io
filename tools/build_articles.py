@@ -2,7 +2,8 @@
 
 For each article that is not a draft, fills article-template.html (made by the weekly site
 build) and writes articles/<name>.html. Also writes articles/index.json for the Articles page and
-articles/sitemap.xml for search engines (robots.txt points to it).
+articles/sitemap.xml for search engines (robots.txt points to it), and puts the list of articles into
+articles.html and af/articles.html themselves (between the <!--alist--> markers).
 Runs automatically whenever an article or the template changes."""
 import html
 import json
@@ -46,6 +47,61 @@ def video_thumb(body):
     return f"videos/thumbs/{m.group(1)}.jpg" if m and (ROOT / f"videos/thumbs/{m.group(1)}.jpg").exists() else ""
 
 
+def card(a, lang, part, up):
+    e = lambda s: html.escape(str(s or ""), quote=True)
+    pic = a["image"] or a["thumb"]
+    if pic and not pic.startswith("http"):
+        pic = "/" + pic.lstrip("/")
+    kicker = " · ".join(x for x in (part, a["author"], nice(a["date"], lang) if a["date"] else "") if x)
+    return (f'<a class="acard" href="{up}articles/{e(a["slug"])}.html">'
+            + (f'<img src="{e(pic)}" alt="" loading="lazy" width="320" height="180">' if pic else "")
+            + f'<div class="acard-w"><p class="kicker">{e(kicker)}</p><h4 aria-level="3">{e(a["title"])}</h4>'
+            + (f'<p class="acard-x">{e(a["summary"])}</p>' if a["summary"] else "") + "</div></a>")
+
+
+def groups(items, lang, words, up):
+    """Newest first in; out: each series together (part 1 first), then the single articles."""
+    e = lambda s: html.escape(str(s or ""), quote=True)
+    series, single, out = {}, [], []
+    for a in items:
+        if a["project"]:
+            series.setdefault(a["project"], []).insert(0, a)
+        else:
+            single.append(a)
+
+    def section(title, arts, numbered):
+        cards = "".join(card(a, lang, words["part"].replace("{n}", str(i)) if numbered else "", up) for i, a in enumerate(arts, 1))
+        out.append(f'<section class="aseries"><h3 class="section" aria-level="2">{e(title)}</h3><div class="agrid">{cards}</div></section>')
+    for name, arts in series.items():
+        if len(arts) > 1:
+            section(name, arts, True)
+        else:
+            single += arts
+    if single:
+        section(words["more"], sorted(single, key=lambda a: a["date"], reverse=True), False)
+    return "".join(out)
+
+
+def fill_lists(index):
+    """Write the list into the Articles pages, so it is there without a script (search engines, AI tools, slow phones)."""
+    for name, up in (("articles.html", ""), ("af/articles.html", "../")):
+        f = ROOT / name
+        if not f.exists() or not index:
+            continue
+
+        def fill(m):
+            lang = m.group(2)
+            words = {k: html.unescape(re.search(rf'data-{k}="([^"]*)"', m.group(1)).group(1)) for k in ("more", "part", "other")}
+            mine, rest = [a for a in index if a["language"] == lang], [a for a in index if a["language"] != lang]
+            other = (f'<details class="aother"{"" if mine else " open"}><summary>{html.escape(words["other"].replace("{n}", str(len(rest))))}</summary>'
+                     f'{groups(rest, lang, words, up)}</details>' if rest else "")
+            return f"{m.group(1)}<!--alist-->{groups(mine, lang, words, up)}{other}<!--/alist-->"
+        doc = f.read_text(encoding="utf-8")
+        new = re.sub(r'(<div class="alist" data-lang="(en|af)"[^>]*>)<!--alist-->.*?<!--/alist-->', fill, doc, flags=re.S)
+        if new != doc:
+            f.write_text(new, encoding="utf-8")
+
+
 def main():
     template = (ROOT / "article-template.html").read_text(encoding="utf-8")
     index, keep = [], set()
@@ -65,7 +121,7 @@ def main():
         if meta.get("image"):
             head += f'<img class="art-image" src="{e(meta["image"])}" alt="">'
         content = markdown.markdown(body, extensions=["extra", "sane_lists", "smarty"])
-        image = absolute(meta.get("image") or ("cards/jaag-na.jpg" if lang == "af" else "cards/reaching-towards.jpg"))
+        image = absolute(meta.get("image") or video_thumb(body) or ("cards/jaag-na.jpg" if lang == "af" else "cards/reaching-towards.jpg"))
         # Tells search engines this page is an article: headline, date, language, picture and who wrote it.
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": str(meta["title"])[:110],
               "inLanguage": lang, "image": image, "url": SITE + f"articles/{md.stem}.html",
@@ -81,7 +137,8 @@ def main():
         if meta.get("project"):
             ld["isPartOf"] = {"@type": "CreativeWorkSeries", "name": str(meta["project"])}
         jsonld = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n")
-        page = (template.replace("{{TITLE}}", e(meta["title"]))
+        page = (template.replace("{{TITLE}} · Reaching Towards · Jaag Na", e(meta["title"]) + (" · Jaag Na" if lang == "af" else " · Reaching Towards"))
+                .replace("{{TITLE}}", e(meta["title"]))
                 .replace("{{DESCRIPTION}}", e(meta.get("summary") or meta["title"]))
                 .replace("{{SLUG}}", e(md.stem))
                 .replace("{{JSONLD}}", jsonld)
@@ -104,6 +161,7 @@ def main():
         + "".join("<url><loc>" + SITE + "articles/" + a["slug"] + ".html</loc>"
                   + ("<lastmod>" + a["date"] + "</lastmod>" if a["date"] else "") + "</url>\n" for a in index)
         + "</urlset>\n", encoding="utf-8")
+    fill_lists(index)
     print(len(index), "articles published")
 
 

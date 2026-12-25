@@ -42,7 +42,7 @@ def cards(videos, ch, lang, watch, prefix):
         y, m, d = v["published"].split("-")
         out.append(f'<a class="vcard" href="https://www.youtube.com/watch?v={e(v["id"])}" rel="noopener">'
                    f'<img src="{prefix}videos/thumbs/{e(v["id"])}.jpg" alt="" loading="lazy" width="320" height="180">'
-                   f'<p class="kicker">{int(d)} {MONTHS[lang][int(m) - 1]} {y}</p><h4>{e(v["title"])}</h4>'
+                   f'<p class="kicker">{int(d)} {MONTHS[lang][int(m) - 1]} {y}</p><h4 aria-level="3">{e(v["title"])}</h4>'
                    f'<span class="vgo">{watch} →</span></a>')
     return "".join(out)
 

@@ -494,7 +494,7 @@ body.study-new .study-tabs, body.study-new .study-app { display: none; }
 .sbar .on { background: var(--red); border-color: var(--red); color: var(--paper-card); }
 .stxt { font-size: .95rem; }
 .strip .snote { margin: 10px 0 6px; font-size: .88rem; font-style: italic; color: var(--sepia); }
-.seps { margin: 0; padding-left: 22px; font-size: .95rem; color: var(--cream-soft); }
+.seps { margin: 0; padding-left: 22px; font-size: .95rem; color: var(--sepia); }
 .seps li { margin-bottom: 3px; }
 .seps .seen { color: var(--ink); }
 .seps .seen::after { content: " ✓"; color: var(--sepia); }
@@ -841,7 +841,7 @@ body.study-new .study-intro + .savebox, body:not(.study-started) .study-intro + 
 .wnote { margin: 0 0 26px; }
 .wmores { margin: 0 0 40px; border-top: 1px solid var(--rule); }
 .wmore { border-bottom: 1px solid var(--rule); }
-.wmore summary { cursor: pointer; padding: 14px 0; font-weight: 700; font-size: 1.12rem; list-style-position: outside; }
+.wmore summary { cursor: pointer; padding: 14px 0; font-weight: 700; font-size: 1.12rem; list-style-position: inside; }
 .wmore summary:hover { color: var(--red); }
 .wmore p { margin: 0 0 14px; max-width: 64ch; }
 .wjoin { margin: 0 0 40px; }
@@ -1102,3 +1102,27 @@ a.vlink:hover { color: var(--red); }
 .creed { margin: 6px 0 30px; padding-left: 2.1em; font-size: 1.18rem; line-height: 1.6; }
 .creed li { padding: 6px 0 6px 6px; border-bottom: 1px solid var(--rule); }
 .creed li::marker { font: 400 .9rem "Special Elite", "Courier New", monospace; color: var(--red); }
+
+/* Check-up with the Web Quality and Design skills (25 Dec 2026) */
+footer img, .masthead .logo { height: auto; aspect-ratio: 1; }
+:where(button, summary, select, input, textarea):focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.week :where(a, button):focus-visible, footer a:focus-visible, .thisweek:focus-visible { outline-color: var(--ochre); }
+.wherenext { margin-bottom: 48px; }  /* the last buttons no longer touch the footer */
+.way-links a { padding: 7px 0 5px; }
+.trust span a { display: inline-block; padding: 2px 0; }
+/* Countries: this week's countries, one chosen for you, and the regions, as buttons big enough for a thumb */
+.regionrow { gap: 8px; align-items: center; margin: 12px 0; }
+.regionrow a, .regionrow button { display: inline-block; padding: 9px 12px 7px; border: 1.5px solid var(--sepia); border-radius: 3px; background: transparent;
+  color: var(--sepia); font: inherit; letter-spacing: inherit; text-transform: inherit; text-decoration: none; cursor: pointer; }
+.regionrow a:hover, .regionrow button:hover { color: var(--red); border-color: var(--red); }
+.regionrow span { color: var(--red); padding-top: 2px; }
+.regionrow .anycountry { background: var(--sepia); color: var(--paper-card); }
+.regionrow .anycountry:hover { background: var(--red); color: var(--paper-card); }
+.acard .kicker { font-size: .68rem; letter-spacing: .1em; }  /* the date stays on one line */
+.quickrow + .regionrow { margin-bottom: 18px; }
+@media (max-width: 640px) {
+  .week .watermark { display: none; }  /* it lay over the last line of the text */
+  .regionrow { font-size: .68rem; letter-spacing: .08em; }
+  .quickrow span { flex-basis: 100%; }
+}
+@media print { .regionrow { display: none; } }
