@@ -1211,3 +1211,11 @@ footer img, .masthead .logo { height: auto; aspect-ratio: 1; }
 .boxcode { font: .82rem/1.5 ui-monospace, Consolas, monospace !important; }
 .boxcopy { border: 0; cursor: pointer; }
 @media print { .sharerow, .askus { display: none; } }
+
+/* Big questions (27 Dec 2026, tools/questions_page.py) */
+.bigq article { padding: 14px 0 6px; border-top: 1px solid rgba(110, 88, 64, .28); scroll-margin-top: 20px; }
+.bigq h3 + article { border-top: 0; padding-top: 4px; }
+.bigq h4 { margin: 0 0 6px; font-size: 1.18rem; }
+.bigq article p { margin: 0 0 8px; max-width: 68ch; }
+.askq { scroll-margin-top: 20px; }
+.askq > p { max-width: 62ch; }
