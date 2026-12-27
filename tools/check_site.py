@@ -25,7 +25,7 @@ from urllib.parse import unquote, urlsplit
 
 MAIN = ["index.html", "archive.html", "countries.html", "news.html", "news-missions.html", "news-persecuted-church.html", "news-church-life.html", "news-other-religions.html", "news-culture-and-state.html",
         "study.html", "videos.html",
-        "articles.html", "submit.html", "for-churches.html", "contact.html", "what-we-believe.html", "corrections.html", "about.html", "how-we-work.html",
+        "articles.html", "submit.html", "for-churches.html", "for-websites.html", "contact.html", "what-we-believe.html", "corrections.html", "about.html", "how-we-work.html",
         "10-40-window.html", "pray-for-the-nations.html", "prayer.html", "bible-study-for-beginners.html", "bible-in-seven-days.html", "pray-for-nigeria.html",
         "trends.html", "quiz.html", "bible-quiz-questions.html", "globe.html"]
 SKIP = {"article-template.html"}  # the layout the articles are poured into, not a page
@@ -55,7 +55,7 @@ def check(root, problems):
     for rel, p in html_pages(root):
         doc = p.read_text(encoding="utf-8")
         bare = SCRIPT.sub("", doc)
-        if len(bare) < 3000:
+        if len(bare) < (1200 if p.name == "prayer-box.html" else 3000):  # the box for other websites is small on purpose
             problems.append(f"{rel}: the page is nearly empty ({len(bare)} characters)")
         if not re.search(r"<title>[^<]{3,}</title>", doc):
             problems.append(f"{rel}: no title")

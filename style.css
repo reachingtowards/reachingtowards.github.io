@@ -1096,7 +1096,7 @@ a.vlink:hover { color: var(--red); }
 
 /* For churches (24 Dec 2026) */
 .churchways { margin-top: 30px; }
-@media (min-width: 900px) { .churchways { grid-template-columns: repeat(6, 1fr); } .churchways .way { grid-column: span 2; } .churchways .way:nth-child(n+4) { grid-column: span 3; } }
+@media (min-width: 900px) { .churchways { grid-template-columns: repeat(6, 1fr); } .churchways .way { grid-column: span 2; } }
 
 /* What we believe (24 Dec 2026) */
 .creed { margin: 6px 0 30px; padding-left: 2.1em; font-size: 1.18rem; line-height: 1.6; }
@@ -1197,3 +1197,17 @@ footer img, .masthead .logo { height: auto; aspect-ratio: 1; }
 /* News by topic (27 Dec 2026) */
 .nchips a { text-decoration: none; } .nchips [hidden] { display: none; }
 .nlinks { margin: 18px 0 0; }
+
+/* Reasons to write, share and pass on (27 Dec 2026, tools/reach.py) */
+.askus { margin: 34px 0 44px; }
+.boxpage .hint { margin: 16px 0 24px; }
+.sharerow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 36px 0 -10px; }
+.sharerow p { margin: 0; font-style: italic; }
+.sharerow div { display: flex; flex-wrap: wrap; gap: 10px; }
+.sharerow .btn { border: 0; cursor: pointer; }
+.boxcols { display: grid; gap: 10px 36px; }
+@media (min-width: 900px) { .boxcols { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); } }
+.boxdemo { width: 100%; border: 0; display: block; }
+.boxcode { font: .82rem/1.5 ui-monospace, Consolas, monospace !important; }
+.boxcopy { border: 0; cursor: pointer; }
+@media print { .sharerow, .askus { display: none; } }

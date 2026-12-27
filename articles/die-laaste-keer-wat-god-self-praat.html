@@ -36,7 +36,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#f1ede2">
 <link rel="preload" href="assets/fonts/Lora-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=d65d52a7">
+<link rel="stylesheet" href="style.css?v=8685a608">
 </head>
 <body class="lang-en inner-page bg-globe">
 <div class="bgfx" aria-hidden="true"><div class="bg-globe"><svg class="globe" viewBox="-320 -320 640 640"><g fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(-18)"><circle r="300"/><line x1="-300" x2="300" y1="0" y2="0"/><line x1="-281" x2="281" y1="-104" y2="-104"/><line x1="-281" x2="281" y1="104" y2="104"/><line x1="-230" x2="230" y1="-193" y2="-193"/><line x1="-230" x2="230" y1="193" y2="193"/><line x1="-150" x2="150" y1="-260" y2="-260"/><line x1="-150" x2="150" y1="260" y2="260"/><ellipse class="mer" style="animation-delay:-0s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-4s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-8s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-12s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-16s" rx="300" ry="300"/><ellipse class="mer" style="animation-delay:-20s" rx="300" ry="300"/><line x1="0" x2="0" y1="-330" y2="330" stroke-dasharray="7 9"/></g></svg></div></div>
@@ -100,7 +100,24 @@
 <p><em>Die studie oor betekenis: Shigehiro Oishi en Ed Diener, &ldquo;Residents of Poor Nations Have a Greater Sense of Meaning in Life Than Residents of Wealthy Nations&rdquo;,</em> Psychological Science <em>25 (2014).</em></p>
 <p><strong>Kyk:</strong> <a href="https://www.youtube.com/watch?v=bwoT8_tHuhM">Die laaste keer wat God self praat in die Bybel</a>. <strong>Leer die verhaal:</strong> <a href="https://reachingtowards.org/af/study.html">Bybelstudie</a>.</p>
 <p><em>Skrifaanhalings kom uit die Bybel, 1933/53-vertaling, © Bybelgenootskap van Suid-Afrika.</em></p></div></article>
-<div lang="en"><nav class="wherenext" aria-label="Where next?"><h2>Where next?</h2><p><a class="btn" href="bible-study-for-beginners.html">Free Bible study for beginners</a><a class="btn" href="videos.html">Videos</a><a class="btn" href="submit.html">Write for us</a></p></nav></div><div lang="af"><nav class="wherenext" aria-label="Waarheen nou?"><h2>Waarheen nou?</h2><p><a class="btn" href="af/bible-study-for-beginners.html">Gratis Bybelstudie vir beginners</a><a class="btn" href="af/videos.html">Video&#x27;s</a><a class="btn" href="af/submit.html">Skryf vir ons</a></p></nav></div></main>
+<div lang="en"><div class="invite askus"><div><h3>What do you think?</h3><p>Do you have a question about this article, or do you read a passage differently? We would like to hear it.</p></div><a class="btn big" href="contact.html?about=article">Write to us</a></div></div><div lang="af"><div class="invite askus"><div><h3>Wat dink jy?</h3><p>Het jy &#x27;n vraag oor hierdie artikel, of lees jy &#x27;n gedeelte anders? Ons wil dit graag hoor.</p></div><a class="btn big" href="af/contact.html?about=article">Skryf vir ons</a></div></div><div lang="en"><div class="sharerow"><p>Do you know somebody who could use this?</p><div><a class="btn ghost sh-wa" href="https://wa.me/" target="_blank" rel="noopener">Send on WhatsApp</a><button type="button" class="btn ghost sh-copy" data-done="Link copied">Copy the link</button></div></div></div><div lang="af"><div class="sharerow"><p>Ken jy iemand wat dit kan gebruik?</p><div><a class="btn ghost sh-wa" href="https://wa.me/" target="_blank" rel="noopener">Stuur op WhatsApp</a><button type="button" class="btn ghost sh-copy" data-done="Skakel gekopieer">Kopieer die skakel</button></div></div></div><script>
+(() => {
+  const addr = () => location.href.split(/[?#]/)[0], name = () => document.title.split(" · ")[0];
+  document.querySelectorAll(".sh-wa").forEach(a => {
+    const set = () => { a.href = "https://wa.me/?text=" + encodeURIComponent(name() + "\n" + addr()); };
+    set(); a.addEventListener("click", set);
+  });
+  document.querySelectorAll(".sh-copy").forEach(b => {
+    const label = b.textContent;
+    b.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(addr()); } catch (x) {
+        const t = document.createElement("textarea"); t.value = addr(); document.body.append(t); t.select(); document.execCommand("copy"); t.remove();
+      }
+      b.textContent = b.dataset.done; setTimeout(() => { b.textContent = label; }, 2500);
+    });
+  });
+})();
+</script><div lang="en"><nav class="wherenext" aria-label="Where next?"><h2>Where next?</h2><p><a class="btn" href="bible-study-for-beginners.html">Free Bible study for beginners</a><a class="btn" href="videos.html">Videos</a><a class="btn" href="submit.html">Write for us</a></p></nav></div><div lang="af"><nav class="wherenext" aria-label="Waarheen nou?"><h2>Waarheen nou?</h2><p><a class="btn" href="af/bible-study-for-beginners.html">Gratis Bybelstudie vir beginners</a><a class="btn" href="af/videos.html">Video&#x27;s</a><a class="btn" href="af/submit.html">Skryf vir ons</a></p></nav></div></main>
 <footer><div class="wrap inner"><img src="assets/img/logo-paper.png" alt="" width="76" height="76"><div><div lang="en"><p class="tagline">Updated every week</p><p>On YouTube: a monthly look at what God is doing in his church around the world.</p><p><a href="https://www.youtube.com/@ReachingTowards">Reaching Towards on YouTube</a> · <a href="https://www.youtube.com/@JaagNaa">In Afrikaans: Jaag Na</a> · <a href="https://www.facebook.com/profile.php?id=61578266116577">Facebook</a></p><p><a href="for-churches.html">For churches</a> · <a href="contact.html">Contact</a> · <a href="what-we-believe.html">What we believe</a> · <a href="how-we-work.html">How we work</a> · <a href="corrections.html">Corrections</a></p><p class="credit">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p></div><div lang="af"><p class="tagline">Elke week bygewerk</p><p>Bybelstudies en die wêreldkerk, in Afrikaans.</p><p><a href="https://www.youtube.com/@JaagNaa">Jaag Na op YouTube</a> · <a href="https://www.youtube.com/@ReachingTowards">In English: Reaching Towards</a> · <a href="https://www.facebook.com/profile.php?id=61578266116577">Facebook</a></p><p><a href="af/for-churches.html">Vir gemeentes</a> · <a href="af/contact.html">Kontak</a> · <a href="af/what-we-believe.html">Wat ons glo</a> · <a href="af/how-we-work.html">Hoe ons werk</a> · <a href="af/corrections.html">Regstellings</a></p><p class="credit">Skrifaanhalings uit die Bybel in Afrikaans (1933/53-vertaling), © Bybelgenootskap van Suid-Afrika.</p></div></div></div></footer>
 <script>
 (function () {
