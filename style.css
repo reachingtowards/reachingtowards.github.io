@@ -917,8 +917,8 @@ a.vlink:hover { color: var(--red); }
 .jumpres .none { padding: 10px 14px; font-style: italic; color: var(--sepia); }
 @media (max-width: 640px) { .jumpbtn { width: 34px; height: 34px; } }
 @media print { .jumpbtn, .jumpbox { display: none !important; } }
-.regionlist .rlinks { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; }
-.regionlist .rlinks a { font-weight: 600; }
+.regionlist .rlinks, .prsec .rlinks { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0; }
+.regionlist .rlinks a, .prsec .rlinks a { font-weight: 600; }
 .kicker.place a { color: inherit; }
 .regionrow { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 14px; font: 700 .72rem "Josefin", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .regionrow a { color: var(--sepia); }
