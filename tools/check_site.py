@@ -23,7 +23,8 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import unquote, urlsplit
 
-MAIN = ["index.html", "archive.html", "countries.html", "news.html", "study.html", "videos.html",
+MAIN = ["index.html", "archive.html", "countries.html", "news.html", "news-missions.html", "news-persecuted-church.html", "news-church-life.html", "news-other-religions.html", "news-culture-and-state.html",
+        "study.html", "videos.html",
         "articles.html", "submit.html", "for-churches.html", "contact.html", "what-we-believe.html", "corrections.html", "about.html", "how-we-work.html",
         "10-40-window.html", "pray-for-the-nations.html", "prayer.html", "bible-study-for-beginners.html", "bible-in-seven-days.html", "pray-for-nigeria.html",
         "trends.html", "quiz.html", "bible-quiz-questions.html", "globe.html"]

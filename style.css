@@ -703,11 +703,11 @@ section.card.ngood { transform: none; margin: 26px 0 30px; border-left: 4px soli
 .ngood .ndate { display: block; margin-top: 3px; font: 400 .82rem "Special Elite", "Courier New", monospace; color: var(--sepia); }
 .ngood-all { margin: 14px 0 0; font-size: .92rem; }
 .nchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 -14px; } .nchips[hidden] { display: none; }
-.nchips button { font: 600 .88rem "Lora", Georgia, serif; color: var(--sepia); background: transparent; border: 1.5px solid var(--sepia); border-radius: 3px; padding: 7px 12px; cursor: pointer; }
-.nchips button:hover { color: var(--red); border-color: var(--red); }
-.nchips button[aria-pressed="true"] { background: var(--sepia); color: var(--paper-card); border-color: var(--sepia); }
-.nchips button:focus-visible, .newslist summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-@media (max-width: 640px) { .ngood ul { grid-template-columns: 1fr; gap: 12px; } .nchips button { padding: 9px 12px; } }
+.nchips :is(button, a) { font: 600 .88rem "Lora", Georgia, serif; color: var(--sepia); background: transparent; border: 1.5px solid var(--sepia); border-radius: 3px; padding: 7px 12px; cursor: pointer; }
+.nchips :is(button, a):hover { color: var(--red); border-color: var(--red); }
+.nchips :is([aria-pressed="true"], [aria-current]) { background: var(--sepia); color: var(--paper-card); border-color: var(--sepia); }
+.nchips :is(button, a):focus-visible, .newslist summary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 640px) { .ngood ul { grid-template-columns: 1fr; gap: 12px; } .nchips :is(button, a) { padding: 9px 12px; } }
 @media print { .nchips, .nsearch { display: none; } }
 .newslist .ndate a { white-space: normal; }
 .newslist li[hidden], .newslist .nmonth[hidden] { display: none !important; }
@@ -1193,3 +1193,7 @@ footer img, .masthead .logo { height: auto; aspect-ratio: 1; }
 .psrc { display: block; margin-top: 3px; font-size: .85rem; font-style: normal; color: var(--sepia); }
 .ownpoints li { margin-bottom: 14px; }
 .ownpoints + h4 { margin: 22px 0 8px; font-size: 1.05rem; }
+
+/* News by topic (27 Dec 2026) */
+.nchips a { text-decoration: none; } .nchips [hidden] { display: none; }
+.nlinks { margin: 18px 0 0; }

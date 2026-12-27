@@ -21,6 +21,7 @@
 - [The 10/40 window](https://reachingtowards.org/10-40-window.html): what the 10/40 window is, its 68 countries written out with a map, and how to pray for them
 - [How to pray for the nations](https://reachingtowards.org/pray-for-the-nations.html): a simple way to pray for one country in ten minutes, seven prayer points and a plan for a week
 - [News](https://reachingtowards.org/news.html): short, checked news from the world church, each line with its source
+- [Missions and Bible translation news](https://reachingtowards.org/news-missions.html), [Persecuted church news](https://reachingtowards.org/news-persecuted-church.html), [Church life](https://reachingtowards.org/news-church-life.html), [Other religions](https://reachingtowards.org/news-other-religions.html), [Faith, culture and the state](https://reachingtowards.org/news-culture-and-state.html): the same news by topic
 - [Trends](https://reachingtowards.org/trends.html): new research on Bible reading, the world church and AI each month, with who measured it and how sure it is
 - [Past weeks](https://reachingtowards.org/archive.html): every past prayer week
 
