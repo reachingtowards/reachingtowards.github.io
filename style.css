@@ -1188,3 +1188,8 @@ footer img, .masthead .logo { height: auto; aspect-ratio: 1; }
 .pqs details p { margin: 0; }
 .pqall { cursor: pointer; border: 0; }
 @media (max-width: 560px) { .pqa { grid-template-columns: 1fr; } }
+
+/* Prayer points made for one country from its news (points.yml, 27 Dec 2026) */
+.psrc { display: block; margin-top: 3px; font-size: .85rem; font-style: normal; color: var(--sepia); }
+.ownpoints li { margin-bottom: 14px; }
+.ownpoints + h4 { margin: 22px 0 8px; font-size: 1.05rem; }
