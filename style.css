@@ -1126,3 +1126,21 @@ footer img, .masthead .logo { height: auto; aspect-ratio: 1; }
   .quickrow span { flex-basis: 100%; }
 }
 @media print { .regionrow { display: none; } }
+
+/* The written country list on the 10/40 page and the week plan on "How to pray for the nations" (27 Dec 2026) */
+.wmore summary h3 { display: inline; margin: 0; font: inherit; color: inherit; }
+.wgroups { columns: 3 210px; column-gap: 28px; }
+.wgroups div { break-inside: avoid; margin: 0 0 18px; }
+.wgroups h4 { margin: 0 0 4px; font-size: 1rem; }
+.prsec .wgroups ul { list-style: none; padding: 0; }
+.prsec .wgroups li { margin: 0; padding: 4px 0; line-height: 1.35; }
+.wgroups li span { font-size: .85rem; color: var(--sepia); }
+.wmoreabout { margin: 14px 0 0; }
+.prsec .ndays { list-style: none; padding: 0; margin: 0 0 14px; }
+.ndays li { padding: 10px 0; border-top: 1px solid var(--rule); }
+.ndays .nday { margin: 0 0 4px; }
+.ndays .nday b { display: inline-block; min-width: 6.5em; }
+.prsec + .verse { margin-top: 38px; }
+.wlist + .prsec, .ndays + .prsec { margin-top: 30px; }
+.nqa h4 { margin: 16px 0 4px; font-size: 1.05rem; }
+@media (max-width: 560px) { .ndays .nday b { display: block; } }
